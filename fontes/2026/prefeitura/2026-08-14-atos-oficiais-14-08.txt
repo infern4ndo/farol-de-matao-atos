@@ -1,0 +1,1203 @@
+                                        PREFEITURA MUNICIPAL DE MATÃO
+                                                  Palácio da Independência
+
+
+
+                 DECRETO Nº 6.052, DE 13 DE AGOSTO DE 2026.
+
+                 REGULAMENTA E INSTITUI OS PROCEDIMENTOS E PRAZOS PARA
+                 APURAÇÃO DA ESCRITURAÇÃO FISCAL NO SISTEMA
+                 GISSONLINE VERSÃO 2 E DÁ OUTRAS PROVIDÊNCIAS.
+
+
+
+
+                APARECIDO FERRARI, Prefeito Municipal de Matão, Estado de São
+Paulo, no uso das atribuições que lhe são conferidas pela Lei Orgânica do Município de
+Matão; e
+
+                CONSIDERANDO a necessidade de estabelecer procedimentos e
+prazos para apuração da escrituração fiscal dos serviços prestados e tomados no
+Município de Matão;
+
+                 CONSIDERANDO que o sistema GissOnline Versão 2 é o instrumento
+eletrônico de controle e fiscalização do Imposto Sobre Serviços de Qualquer Natureza
+(ISSQN);
+
+                 CONSIDERANDO a obrigatoriedade de emissão da Nota Fiscal de
+Serviços Eletrônica (NFS-e), conforme disposições do Decreto nº 6.029, de 23 de julho de
+2026;
+
+                 D E C R E T A:
+
+
+                                     CAPÍTULO I
+                              DAS DISPOSIÇÕES GERAIS
+
+                Artigo 1º. Este Decreto regulamenta os procedimentos, prazos e
+obrigações acessórias relativas à apuração da escrituração fiscal dos serviços prestados e
+tomados no Município de Matão/SP, utilizando-se o sistema eletrônico GissOnline - Versão
+2.
+
+                 Artigo 2º. Para os efeitos deste Decreto, considera-se:
+
+               I – Escrituração Fiscal: o registro eletrônico das operações de prestação
+e tomada de serviços sujeitos à incidência do Imposto Sobre Serviços de Qualquer
+Natureza (ISSQN), realizado no sistema GissOnline Versão 2;
+
+                   II – Apuração: o procedimento de totalização das operações fiscais
+relativas à receita tributável e aos serviços tomados, para determinação do débito e crédito
+fiscal do contribuinte;
+
+                 III – Prestador de Serviço: a pessoa física ou jurídica que emite Nota
+Fiscal de Serviços Eletrônica (NFS-e) pela prestação de serviços sujeitos à incidência do
+ISSQN;
+                                       PREFEITURA MUNICIPAL DE MATÃO
+                                                 Palácio da Independência
+
+
+
+                   IV – Tomador de Serviço: a pessoa física ou jurídica que recebe ou
+utiliza os serviços prestados;
+
+                V – Competência: o mês de referência das operações de prestação ou
+tomada de serviços;
+
+                  VI – Apuração de Ofício: a totalização automática das operações fiscais
+realizada pelo sistema GissOnline Versão 2, independentemente de ação do contribuinte.
+
+
+                               CAPÍTULO II
+                DOS PRAZOS PARA ESCRITURAÇÃO E APURAÇÃO
+
+                 Artigo 3º. A escrituração dos serviços tomados e prestados, com a
+respectiva apuração, deverá ocorrer até o dia 15 (quinze) do mês imediatamente
+subsequente ao da competência correspondente aos serviços registrados na Nota Fiscal
+de Serviços Eletrônica (NFS-e).
+
+                  Parágrafo único. A escrituração de que trata este artigo compreende a
+conferência, inclusão, correção e validação de todas as operações de prestação e tomada
+de serviços sujeitas à incidência do ISSQN.
+
+                  Artigo 4º. No dia 16 (dezesseis) de cada mês, o sistema GissOnline
+Versão 2 executará automaticamente, de ofício e independentemente de qualquer ação do
+contribuinte, a apuração relativa à competência do mês imediatamente anterior.
+
+                                     Seção I
+                 Da Apuração de Ofício para o Prestador de Serviço
+
+                Artigo 5º. Para o prestador de serviço, a apuração de ofício realizada no
+dia 16 de cada mês compreenderá:
+
+                 I – A totalização das operações tributáveis pelo imposto, através da
+somatória das Receitas oriundas das Notas Fiscais de Serviços Eletrônicas (NFS-e) que
+foram emitidas nas prestações de serviços durante a competência respectiva;
+
+                 II – O cálculo do Imposto Sobre Serviços de Qualquer Natureza (ISSQN)
+incidente sobre a receita tributável, observadas as alíquotas e as legislações aplicáveis;
+
+                III – A identificação de eventuais créditos ou débitos fiscais decorrentes
+da competência apurada;
+
+                  IV – A geração automática de relatório de apuração acessível ao
+contribuinte no sistema eletrônico.
+
+                                      Seção II
+                  Da Apuração de Ofício para o Tomador de Serviço
+
+                Artigo 6º. Para o tomador de serviço, a apuração de ofício realizada no
+dia 16 de cada mês compreenderá a totalização das operações tributáveis pelo imposto,
+através da somatória das seguintes operações fiscais:
+                                       PREFEITURA MUNICIPAL DE MATÃO
+                                                 Palácio da Independência
+
+
+
+                  I – Dos registros das Notas Fiscais de Serviços Eletrônicas (NFS-e)
+relativas a serviços tomados que lhe foram gravadas automaticamente em sua
+escrituração, oriundas dos prestadores estabelecidos no Município de Matão;
+
+                II – Dos registros das Notas Fiscais registradas como serviços tomados
+de prestadores de fora do Município;
+
+                III – Dos registros de serviços tomados sem documento fiscal, oriundos
+de prestadores de dentro e de fora do Município.
+
+                  Artigo 7º. A apuração realizada para o tomador de serviço tem caráter
+informativo e de controle, possibilitando a identificação de operações de serviços tomados
+e suas respectivas bases de cálculo para fins de registro contábil e fiscal.
+
+
+                                CAPÍTULO III
+                 DO ACESSO AO SISTEMA GISSONLINE VERSÃO 2
+
+                Artigo 8º. O acesso ao ambiente eletrônico de apuração no sistema
+GissOnline Versão 2 será realizado mediante a utilização de Senha Pessoal por usuário
+devidamente cadastrado no sistema.
+
+               § 1º A Senha Pessoal é de responsabilidade exclusiva do usuário, sendo
+vedado seu compartilhamento com terceiros.
+
+                 § 2º O contribuinte é responsável por todas as operações realizadas em
+sua conta, independentemente de quem as tenha executado, utilizando a respectiva Senha
+Pessoal.
+
+                  § 3º A Administração Tributária Municipal não se responsabiliza por
+danos decorrentes de uso indevido da Senha Pessoal ou de segurança inadequada da
+conta do usuário.
+
+                 § 4º O acesso ao sistema será feito através de login e senha, devendo o
+contribuinte manter sigilo absoluto sobre seus dados de acesso.
+
+
+                                CAPÍTULO IV
+                    DA MODALIDADE DE PAGAMENTO AVULSO
+
+                 Artigo 9º. Fica instituída a Modalidade de "Pagamento Avulso" para
+permitir que contribuintes recolham o Imposto Sobre Serviços de Qualquer Natureza
+(ISSQN) quando não tenha ocorrido a importação automática das Notas Fiscais de
+Serviços Eletrônicas (NFS-e) do ambiente nacional de emissão.
+
+                § 1º A Modalidade de Pagamento Avulso aplica-se tanto para serviços
+prestados quanto para serviços tomados.
+
+                § 2º Para geração do Pagamento Avulso, o contribuinte deverá informar
+ao sistema GissOnline Versão 2:
+                                        PREFEITURA MUNICIPAL DE MATÃO
+                                                  Palácio da Independência
+
+
+
+                 I – O total da base de cálculo;
+
+                 II – A discriminação individualizada por item de serviço;
+
+                 III – A respectiva competência de referência.
+
+               § 3º O sistema gerará automaticamente a Guia de Recolhimento do
+Imposto Sobre Serviços de Qualquer Natureza para pagamento da obrigação tributária.
+
+                Artigo 10. O crédito fiscal pago decorrente do recolhimento da guia de
+Pagamento Avulso será automaticamente descontado do montante total apurado na
+respectiva competência, quando da realização da apuração de ofício ou pelo contribuinte.
+
+                 § 1º O desconto será realizado pela transferência automática do valor
+pago para o crédito do contribuinte no sistema.
+
+                 § 2º Caso o valor pago no Pagamento Avulso seja superior ao débito
+apurado, a diferença poderá ser restituída, mediante Processo Administrativo Fiscal.
+
+                                CAPÍTULO V
+                    DA RESPONSABILIDADE DO CONTRIBUINTE
+
+                  Artigo 11. As importações automáticas das Notas Fiscais de Serviços
+Eletrônicas (NFS-e) do portal nacional de emissão de notas não eximem a
+responsabilidade do contribuinte em realizar a conferência detalhada das informações
+disponibilizadas para apuração.
+
+               § 1º O contribuinte é responsável por verificar a correção, a completude
+e a consistência de todas as informações contidas nas NFS-e importadas
+automaticamente.
+
+                 § 2º Identificadas inconsistências ou erros nas informações importadas,
+o contribuinte deverá comunicá-los imediatamente à Administração Tributária Municipal
+através de protocolo digital.
+
+                 § 3º A responsabilidade do contribuinte pela conferência das informações
+não afasta a responsabilidade solidária do prestador de serviço pela emissão correta da
+NFS-e.
+
+                   Artigo 12. O contribuinte é responsável pela manutenção de toda a
+documentação que fundamente as operações de prestação e tomada de serviços, devendo
+disponibilizá-la à Administração Tributária Municipal quando solicitado.
+
+                                  CAPÍTULO VI
+                          DA REABERTURA DE APURAÇÃO
+
+               Artigo 13. Uma vez realizada a apuração, pelo contribuinte ou de ofício,
+a mesma poderá ser reaberta para correções de inconsistências ou erros mediante
+Processo Administrativo Fiscal.
+                                        PREFEITURA MUNICIPAL DE MATÃO
+                                                  Palácio da Independência
+
+
+
+                 § 1º A apuração realizada pelo contribuinte, quando resultar em
+declaração reconhecendo débito fiscal, constitui o crédito tributário, dispensada qualquer
+outra providência por parte da Administração Tributária Municipal para a sua constituição.
+
+                 § 2º O pedido de reabertura de apuração deverá ser protocolizado
+através de protocolo digital, no sítio eletrônico da Prefeitura Municipal de Matão.
+
+                 § 3º O pedido de reabertura deverá conter:
+
+                 I – Identificação clara da competência cuja apuração se busca reabrir;
+
+                 II – Descrição detalhada das inconsistências ou erros identificados;
+
+                 III – Documentação que fundamente as correções solicitadas;
+
+                 IV – Demonstração do impacto das correções no débito ou crédito fiscal.
+
+                 § 4º A Administração Tributária Municipal terá o prazo de 30 (trinta) dias
+para analisar o pedido de reabertura de apuração, podendo solicitar documentação ou
+informações complementares ao contribuinte.
+
+                  § 5º Caso seja deferido o pedido de reabertura, o contribuinte poderá
+registrar as correções de inconsistências ou erros identificadas e procederá ao recálculo
+da apuração.
+
+                  § 6º Caso seja indeferido o pedido de reabertura, o contribuinte poderá
+interpor recurso administrativo nos termos da legislação tributária municipal.
+
+                                    CAPÍTULO VII
+                                  DAS PENALIDADES
+
+                Artigo 14. O não cumprimento do prazo estabelecido no artigo 3º para
+apuração, por parte do prestador ou tomador de serviço, sujeitará o contribuinte às
+penalidades previstas no Código Tributário Municipal, Lei nº 4.147, de 25 de março de
+2010, em especial a multa prevista no artigo 118, inciso VI, alínea "g".
+
+                § 1º Sem prejuízo da multa prevista no caput, aplicam-se as demais
+penalidades e acréscimos previstos na legislação tributária municipal.
+
+                Artigo 15. A utilização indevida da Senha Pessoal, o compartilhamento
+com terceiros ou a violação das medidas de segurança poderá ensejar a suspensão
+temporária do acesso ao sistema GissOnline Versão 2, sem prejuízo de outras
+penalidades.
+
+                                   CAPÍTULO VIII
+                                DOS CASOS OMISSOS
+
+                  Artigo 16. Os casos omissos não previstos neste Decreto, bem como as
+questões relativas ao cumprimento das obrigações acessórias de apuração da escrituração
+fiscal, serão dirimidos pelo Diretor do Departamento de Arrecadação e Administração
+Tributária, mediante ato específico.
+                                       PREFEITURA MUNICIPAL DE MATÃO
+                                                 Palácio da Independência
+
+
+
+                                   CAPÍTULO IX
+                              DAS DISPOSIÇÕES FINAIS
+
+                 Artigo 17. A Administração Tributária Municipal poderá editar Instruções
+Normativas, Portarias e Resoluções visando ao melhor cumprimento das disposições deste
+Decreto e ao esclarecimento de dúvidas operacionais relacionadas ao sistema GissOnline
+Versão 2.
+
+                  Artigo 18. As disposições deste Decreto não afastam a responsabilidade
+do contribuinte perante a legislação tributária municipal e federal aplicável.
+
+                 Artigo 19. As obrigações acessórias de escrituração e apuração no
+sistema GissOnline Versão 2 integram-se às obrigações que decorrem da emissão
+obrigatória da Nota Fiscal de Serviços Eletrônica (NFS-e), nos termos do Decreto nº 6.029,
+de 23 de julho de 2026.
+
+                                  CAPÍTULO X
+                         DAS DISPOSIÇÕES TRANSITÓRIAS
+
+                  Artigo 20. Para fins de apuração complementar da competência 06/2026
+e da competência 07/2026, fica prorrogado o prazo estabelecido no artigo 3º e no artigo 4º
+para o dia 20 (vinte) de agosto de 2026.
+
+               Parágrafo Único. A prorrogação de que trata este artigo refere-se
+exclusivamente às competências mencionadas, não gerando efeitos para períodos
+posteriores.
+
+                 Artigo 21. Este Decreto entra em vigor na data de sua publicação,
+retroagindo os seus efeitos a 1º de julho de 2026, revogadas as disposições em contrário.
+
+
+                  Palácio da Independência, aos 13 de agosto de 2026.
+
+
+
+                                APARECIDO FERRARI
+                                  Prefeito Municipal
+                                              PREFEITURA MUNICIPAL DE MATÃO
+                                                        Palácio da Independência
+
+
+
+                    EDITAL DE CONVOCAÇÃO Nº 90/2026
+
+
+                       A Prefeitura Municipal de Matão, nos termos do Concurso Público
+nº 03/2023, CONVOCA por meio deste os candidatos habilitados no certame para os
+cargos abaixo relacionados, devendo comparecer, no prazo improrrogável de 05
+(cinco) dias, junto ao Departamento de Gestão de Pessoas, localizado à Rua Oreste
+Bozelli nº 1.165 - Centro, Matão/SP, para manifestar interesse em sua contratação.
+
+I – Em virtude da desistência do 13° classificado:
+
+                                  NOME                          RG                   CARGO
+CLASS
+
+
+   15º     JOSÉ EDUARDO MARTINS ARRUDA                     24.XXX.004-3
+                                                                          AGENTE DE COMBATE À ENDEMIAS
+
+
+
+                       A presente convocação tem por objetivo o suprimento de emprego
+público efetivo existente no quadro de pessoal da Prefeitura Municipal de Matão.
+                       Na impossibilidade de comparecimento do candidato, este poderá
+fazer-se representar por Procurador devidamente constituído para tal fim.
+                       O não atendimento da presente convocação será considerado
+desistência, sendo convocado o próximo candidato classificado, visando à continuidade
+da prestação de serviços à comunidade.
+
+
+
+                 Palácio da Independência, aos 12 de agosto de 2026.
+
+
+
+                                   APARECIDO FERRARI
+
+                                      Prefeito Municipal
+                                              PREFEITURA MUNICIPAL DE MATÃO
+                                                        Palácio da Independência
+
+
+
+                    EDITAL DE CONVOCAÇÃO Nº 91/2026.
+
+                       A Prefeitura Municipal de Matão, nos termos do Concurso Público
+nº 01/2023, CONVOCA por meio deste os candidatos habilitados no certame para os
+cargos abaixo relacionados, devendo comparecer, no prazo improrrogável de 05
+(cinco) dias, junto ao Departamento de Gestão de Pessoas, localizado à Rua Oreste
+Bozelli nº 1.165 - Centro, Matão/SP, para manifestar interesse em sua contratação.
+I – Em virtude da desistência do 02º classificado:
+
+                                  NOME                          RG                   CARGO
+
+CLASS
+
+
+                                                                          AGENTE DE INFRAESTRUTURA –
+  03ª     JULIO CESAR RAMOS                                44.XXX.172-9
+                                                                                    PINTOR
+
+
+
+A presente convocação tem por objetivo o suprimento de emprego público efetivo
+existente no quadro de pessoal da Prefeitura Municipal de Matão.
+                       Na impossibilidade de comparecimento do candidato, este poderá
+fazer-se representar por Procurador devidamente constituído para tal fim.
+                       O não atendimento da presente convocação será considerado
+desistência, sendo convocado o próximo candidato classificado, visando à continuidade
+da prestação de serviços à comunidade.
+
+
+                 Palácio da Independência, aos 04 de agosto de 2026.
+
+
+
+
+                                    APARECIDO FERRARI
+
+                                      Prefeito Municipal
+                                       PREFEITURA MUNICIPAL DE MATÃO
+                                                 Palácio da Independência
+
+
+
+                      EDITAL DE CONVOCAÇÃO Nº 92/2026.
+
+                     A Prefeitura Municipal de Matão, nos termos do Concurso Público
+nº 01/2023, CONVOCA por meio deste os candidatos habilitados no certame para os
+cargos abaixo relacionados, devendo comparecer, no prazo improrrogável de 05
+(cinco) dias, junto ao Departamento de Gestão de Pessoas, localizado à Rua Oreste
+Bozelli nº 1.165 - Centro, Matão/SP, para manifestar interesse em sua contratação.
+I – Para atender as necessidades:
+
+                             NOME                        RG                  CARGO
+CLAS
+S
+
+  15ª    MONIQUE PINTO DE FREITAS                    50.XXX.749      ASSISTENTE SOCIAL
+         MARIA EDUARDA CAPORUSSO                     53.XXX.692
+  16ª
+         HERRERA                                     -1              ASSISTENTE SOCIAL
+         VITÓRIA REGINA GONÇALVES DE                 39.XXX.130
+  17ª
+         SOUZA                                       -3              ASSISTENTE SOCIAL
+                                                                          AGENTE DE
+                                                     48.XXX.280
+  49ª    CARLOS ALEXANDRE BENÍCIO                                     INFRAESTRUTURA –
+                                                     -4
+                                                                          MOTORISTA
+
+
+A presente convocação tem por objetivo o suprimento de emprego público efetivo
+existente no quadro de pessoal da Prefeitura Municipal de Matão.
+                     Na impossibilidade de comparecimento do candidato, este poderá
+fazer-se representar por Procurador devidamente constituído para tal fim.
+                     O não atendimento da presente convocação será considerado
+desistência, sendo convocado o próximo candidato classificado, visando à continuidade
+da prestação de serviços à comunidade.
+
+
+               Palácio da Independência, aos 11 de agosto de 2026.
+
+
+
+                                APARECIDO FERRARI
+
+                                Prefeito Municipal
+                                       PREFEITURA MUNICIPAL DE MATÃO
+                                                 Palácio da Independência
+
+
+
+                 EDITAL DE CONVOCAÇÃO Nº 93/2026.
+
+
+                    A Prefeitura Municipal de Matão, nos termos do Concurso Público
+nº 05/2023, CONVOCA por meio deste os candidatos habilitados no certame para os
+cargos abaixo relacionados, devendo comparecer, no prazo improrrogável de 05
+(cinco) dias, junto ao Departamento de Gestão de Pessoas, localizado à Rua Oreste
+Bozelli nº 1.165 – Centro, Matão/SP, para manifestar interesse em sua contratação.
+I– Para atender as necessidades:
+
+                             NOME                         RG                   CARGO
+CLASS
+
+                                                                    AGENTE DE POLITICAS SOCIAIS -
+  61º    PAULA APARECIDA MOALLA WEISS BORGES        60.XXX.625-1    AUXILIAR DE DESENVOLVIMENTO
+                                                                               INFANTIL
+
+
+                    A presente convocação tem por objetivo o suprimento de emprego
+público efetivo existente no quadro de pessoal da Prefeitura Municipal de Matão.
+
+
+                    Na impossibilidade de comparecimento do candidato, este poderá
+fazer-se representar por Procurador devidamente constituído para tal fim.
+
+
+                    O não atendimento da presente convocação será considerado
+desistência, sendo convocado o próximo candidato classificado, visando à
+continuidade da prestação de serviços à comunidade.
+
+
+
+              Palácio da Independência, aos 11 de agosto de 2026.
+
+
+
+
+                              APARECIDO FERRARI
+                               Prefeito Municipal
+                                          PREFEITURA MUNICIPAL DE MATÃO
+                                                    Palácio da Independência
+
+
+
+                    EDITAL DE CONVOCAÇÃO Nº 94/2026
+
+
+
+                     A Prefeitura Municipal de Matão, nos termos do Concurso
+Público nº 03/2023, CONVOCA por meio deste os candidatos habilitados no
+certame para os cargos abaixo relacionados, devendo comparecer, no
+prazo improrrogável de 05 (cinco) dias, junto ao Departamento de Gestão
+de Pessoas, localizado à Rua Oreste Bozelli nº 1.165 - Centro, Matão/SP,
+para manifestar interesse em sua contratação.
+
+I – Para atender as necessidades:
+
+                              NOME                            RG                   CARGO
+CLASS
+
+
+  13º    GABRIELA CALEGARI SILVA                         52.XXX.324-2
+                                                                        AGENTE DE COMBATE À ENDEMIAS
+
+  14º    TIAGO HENRIQUE VALDIVINO                        35.XXX.224-X
+                                                                        AGENTE DE COMBATE À ENDEMIAS
+
+
+
+                     A presente convocação tem por objetivo o suprimento de
+emprego público efetivo existente no quadro de pessoal da Prefeitura
+Municipal de Matão.
+                     Na impossibilidade de comparecimento do candidato, este
+poderá fazer-se representar por Procurador devidamente constituído para tal
+fim.
+                     O não atendimento da presente convocação será considerado
+desistência, sendo convocado o próximo candidato classificado, visando à
+continuidade da prestação de serviços à comunidade.
+
+
+
+            Palácio da Independência, aos 11 de agosto de 2026.
+
+
+
+                              APARECIDO FERRARI
+
+                                    Prefeito Municipal
+                                        PREFEITURA MUNICIPAL DE MATÃO
+                                                  Palácio da Independência
+
+
+
+
+              EDITAL DE DIVULGAÇÃO - HETEROIDENTIFICAÇÃO
+
+
+
+                   A Prefeitura Municipal de Matão, nos termos Edital do Concurso
+Público nº 04/2023, em conformidade com o art. 33 e seguintes Lei Complementar
+nº 01, de 19 de janeiro de 2023, torna público o resultado do procedimento de
+heteroidentificação, nos termos que segue:
+
+
+
+   CLASSIFICAÇÃO              NOME                      CARGO                 RESULTADO
+
+
+        11ª              VITORIA CAROLINE        PROFESSOR I – EDUCAÇÃO       FAVORÁVEL
+                           DOS SANTOS                   ESPECIAL
+
+
+
+
+                Palácio da Independência, aos 10 de agosto de 2026.
+
+
+
+
+                                  APARECIDO FERRARI
+                                  Prefeito Municipal
+                                        PREFEITURA MUNICIPAL DE MATÃO
+                                                  Palácio da Independência
+
+
+
+             LEI Nº 6.422, DE 12 DE AGOSTO DE 2026.
+             PROJETO DE LEI Nº 0118/2026
+             AUTORIA: Executivo Municipal
+             Dispõe sobre a desafetação de área pública e autoriza
+             a afetação de imóvel que especifica e dá outras
+             providências.
+
+
+A CÂMARA MUNICIPAL DE MATÃO DECRETA E EU PROMULGO A
+SEGUINTE LEI:
+
+                    Art. 1º - Fica o Poder Executivo Municipal autorizado a
+desafetar, por interesse público, da categoria de bens de uso comum do povo, com
+a destinação específica de “Praça”, passando a integrar a categoria de área
+institucional, o imóvel de propriedade municipal, situado com frente para a
+Avenida Padre Nelson Antonio Romão, abaixo descrito:
+
+         “Uma área de terras de forma irregular, afetada como praça, desdobrada de
+         maior área, situada com frente para a Avenida Padre Nelson Antonio Romão,
+         esquina com as vias públicas Rua Sinharinha Frota e Rua Cesário Mota,
+         encerrando a área total de 2.838,65 m² (dois mil oitocentos e trinta e oito metros
+         e sessenta e cinco decímetros quadrados), com as seguintes medidas e
+         confrontações: Tem início no alinhamento predial da Avenida Padre Nelson
+         Antonio Romão, no ponto nº 00, localizado junto ao ponto da curva de
+         concordância com a Rua Sinharinha Frota, segue no sentido horário com
+         azimute de 330º51’47” e distância de 30,81 m (trinta metros e oitenta e um
+         centímetros), até o ponto nº 01, daí segue com azimute de 334º14’01” e distância
+         de 34,24 m (trinta e quatro metros e vinte e quatro centímetros), até o ponto nº
+         02, daí segue em curva a direita medindo 8,58 m (oito metros e cinquenta e oito
+         centímetros), curva com raio de 5,00 (cinco metros) e tangente de 5,78 m (cinco
+         metros e setenta e oito centímetros), até o ponto nº 03, confrontando do ponto
+         nº 00 até o ponto nº 03, passando pelos pontos nº 01 e nº 02, com a área
+         desdobrada, daí segue com azimute de 72º32’47” e distância de 34,33 m (trinta
+         e quatro metros e trinta e três centímetros) até o ponto nº 04, onde confronta
+         com a Rua Cesário Motta, daí segue com azimute de 162º27’11” e distância de
+         88,90 m (oitenta e oito metros e noventa centímetros), até o ponto nº 05, onde
+         confronta com a propriedade da Prefeitura Municipal de matão, imóvel
+         matriculado sob o nº 13.989, propriedade da Associação Comercial e Industrial
+         de matão, imóvel matriculado sob nº 13.990, propriedade da Prefeitura
+         Municipal de Matão, imóveis matriculados sob os números 13.991 e 13.992, daí
+         segue com azimute de 252C26’18” e distância de 4,68 m (quatro metros e
+         sessenta e oito centímetros), até o ponto nº 06, onde confronta com a Rua
+         Sinharinha Frota, daí segue em curva a direita medindo 32,85 m (trinta e dois
+         metros e oitenta e cinco centímetros), curva com raio de 24,00 m (vinte e quatro
+         metros) e tangente de 19,58 m (dezenove metros e cinquenta e oito centímetros),
+         até o ponto inicial desta descrição, onde confronta com a área desdobrada.
+         Referido imóvel, acha-se cadastrado na Prefeitura Municipal de Matão/SP, com
+         a inscrição cartográfica nº 253.21.55.0170.01.001.2 e com o código nº 16.269.”
+
+
+
+                   Art. 2º O imóvel descrito no art. 1° da presente lei, fica afetado
+como área institucional, destinada à sede da Câmara Municipal.
+
+                      Art. 3º Para a compensação da área desafetada de que trata o
+art.1º desta Lei, fica o Poder Executivo autorizado a afetar como área verde o imóvel
+de sua propriedade, de igual tamanho, com 3.000,00 m² (três mil metros
+quadrados), registrado no Cartório de Registro de Imóveis de Matão, sob a
+matrícula nº 57.289 do Livro nº 2 do Registro Geral.
+                                       PREFEITURA MUNICIPAL DE MATÃO
+                                                 Palácio da Independência
+
+
+
+                    Parágrafo único: A área de terra de que trata o caput do art.
+3º desta Lei, destinada a afetação como área verde, possui as seguintes medidas e
+confrontações:
+
+         “Uma área de terras – Área 02, desdobrada de uma área de terras, designada
+         Área 02, desmembrada de área maior, de forma irregular, situada com frente
+         para a Avenida José Lian, nesta cidade, distrito, município e comarca de Matão
+         SP, com área de 3.000,00 m2 (três mil metros quadrados), com as seguintes
+         medidas e confrontações. Tem início no ponto L, junto ao alinhamento da
+         Avenida José Lian, dai segue no sentido horário, do lado esquerdo com azimute
+         de 74º 27’ 38” e distância de 63,50 m (sessenta e três metros e cinquenta
+         centímetros), ate o ponto M, onde confronta com a Área 01, matriculada sob nº
+         36.847, dai segue no fundo com azimute de 164º 27’ 41” e distância de 38,97 m
+         (trinta e oito metros e noventa e sete centímetros), ate o ponto 3-A, onde
+         confronta com terras da Fazenda Pública Municipal de Matão, dai segue
+         medindo no fundo com azimute de 216º 57’ 38” e distância de 15,024 m (quinze
+         metros e vinte e quatro milímetros), ate o ponto 3-A1, onde confronta com terras
+         da Fazenda Pública Municipal de Matão, dai segue do lado direito com azimute
+         de 254º 39’ 41” e distância de 51,744 m (cinquenta e um metros e setecentos e
+         quarenta e quatro milímetros), ate o ponto JA, onde confronta com a área 02A,
+         do referido desdobro, dai segue medindo na frente com azimute de 344º 39’ 41”
+         e distância de 40,245 m (quarenta metros e duzentos e quarenta e cinco
+         milímetros), ate o ponto 8, onde confronta com a Avenida José Lian (aberta na
+         área 03, citada na referida matricula), dai segue medindo na frente com
+         azimute de 344º 39’ 41” e distância de 7,69 m (sete metros e sessenta e nove
+         centímetros), ate o ponto L, Ponto inicial desta descrição, onde confronta com a
+         Avenida José Lian. Referido imóvel acha-se cadastrado na Prefeitura Municipal
+         de Matão/SP, com a inscrição cartográfica nº 412.13.56.0005.01.001.1 e com o
+         código nº 32.780.”
+
+
+
+                    Art. 4º Fica o Poder Executivo autorizado a efetuar os atos
+necessários para a consecução do objetivo desta Lei.
+
+
+                   Art. 5° - As despesas inerentes à execução da presente Lei
+ocorrerão por conta de dotação própria do orçamento vigente.
+
+
+                   Art. 6° - Esta Lei entrará em vigor na data da sua publicação,
+revogadas as disposições em contrário.
+
+
+
+                   Palácio da Independência, aos 12 de agosto de 2026.
+
+
+
+                            APARECIDO FERRARI
+                             Prefeito Municipal
+                                          PREFEITURA MUNICIPAL DE MATÃO
+                                                    Palácio da Independência
+
+
+
+              LEI Nº 6.423, DE 12 DE AGOSTO DE 2026.
+              PROJETO DE LEI Nº 0122/2026
+              AUTORIA: Executivo Municipal
+              Dispõe sobre a desafetação de áreas públicas e autoriza a afetação
+              de imóvel que especifica e dá outras providências.
+
+
+A CÂMARA MUNICIPAL DE MATÃO DECRETA E EU PROMULGO A SEGUINTE
+LEI:
+
+                   Art. 1º Fica o Poder Executivo Municipal autorizado a
+desafetar, por interesse público, da categoria de bens de uso comum do povo,
+com a destinação específica de “Sistema de Lazer”, passando a integrar a
+categoria de área institucional, os imóveis de propriedade municipal, abaixo
+descritos:
+
+          “Uma área de terras, afetada como Sistema de Lazer, denominada Área A,
+          desmembrada de maior área, da Quadra B, do Loteamento denominado Jardim
+          Paraíso II, situado com frente para a Rua Serafim Hermida Soares esquina com
+          a Avenida Francisco Albericci, nesta cidade, distrito, município e comarca de
+          Matão/SP, medindo 77,65 m (setenta e sete metros e sessenta e cinco
+          centímetros) de frente, onde confronta com a referida via pública; do lado
+          direito para quem olha de frente para o imóvel segue com ângulo interno de
+          90º25’12” medindo 47,85 m (quarenta e sete metros e oitenta e cinco
+          centímetros) onde confronta com Sistema de Lazer B, desmembrado de maior
+          área de propriedade do Município de Matão; segue no fundo com ângulo interno
+          de 89º24’20” medindo 78,00 m (setenta e oito metros), onde confronta com a
+          Rua Adelino Bessi; do lado esquerdo mede 29,56 m (vinte e nove metros e
+          cinquenta e seis centímetros) onde confronta com a Avenida Francisco Albericci;
+          sendo certo que entre as vias públicas Rua Serafim Hermida Soares e Avenida
+          Francisco Albericci, mede em curva 14,14 m (quatorze metros e quatorze
+          centímetros), com tangente de 9,00 m (nove metros) e raio de 9,00 m (nove
+          metros); e entre as vias públicas Rua Adelino Bessi e Avenida Francisco
+          Albericci, mede em curva 14,21 m (quatorze metros e vinte e um centímetros)
+          com tangente de 8,97 m (oito metros e noventa e sete centímetros) e raio de 9,00
+          m (nove metros), perfazendo uma área total de 4.104,18 m² (quatro mil, cento e
+          quatro metros e dezoito decímetros quadrados). Referido imóvel acha-se
+          cadastrado na Prefeitura Municipal de Matão/SP, com a inscrição cartográfica
+          nº 412.11.81.0373.01.001.1 e com o código nº 18.626.”
+
+          “Uma área de terras, afetada como Sistema de Lazer, denominada Área B,
+          desmembrada de maior área, da Quadra B, do Loteamento denominado Jardim
+          Paraíso II, situado com frente para a Rua Serafim Hermida Soares, nesta
+          cidade, distrito, município e comarca de Matão/SP, medindo 65,35 m (sessenta
+          e cinco metros e trinta e cinco centímetros) de frente, onde confronta com a
+          referida via pública; do lado direito para quem olha de frente para o imóvel
+          segue com ângulo interno de 90º medindo 48,00 m (quarenta e oito metros)
+          onde confronta com o prédio nº 306 da Rua Serafim Hermida Soares, edificado
+          no lote 04 da quadra B, e com o prédio nº 307 da Rua Adelino Bessi, edificado
+          no lote 01 da quadra B; segue no fundo com ângulo interno de 90º medindo
+          65,00 m (sessenta e cinco metros), onde confronta com a Rua Adelino Bessi;
+          segue do lado esquerdo com ângulo de 90º35’40” medindo 47,85 m (quarenta e
+          sete metros e oitenta e cinco centímetros) onde confronta com o Sistema de Lazer
+          A desmembrado de maior área de propriedade do Município de Matão;
+          fechando o perímetro urbano com ângulo interno de 89º34’48”, perfazendo uma
+          área total de 3.121,48 m² (três mil, cento e vinte e um metros e quarenta e oito
+          decímetros quadrados). Referido imóvel acha-se cadastrado na Prefeitura
+          Municipal      de    Matão/SP,      com      a    inscrição  cartográfica     nº
+          412.11.81.0091.01.001.1 e com o código nº 23.940.”
+
+
+                      Art. 2º Para a compensação das áreas desafetadas de que trata o art.1º
+desta Lei, fica o Poder Executivo autorizado a afetar como sistema de lazer o imóvel de sua
+                                         PREFEITURA MUNICIPAL DE MATÃO
+                                                   Palácio da Independência
+
+
+
+propriedade, de igual tamanho, com 7.546,68 m² (sete mil quinhentos e quarenta e seis
+metros e sessenta e oito decímetros quadrados), registrado no Cartório de Registro de
+Imóveis de Matão, sob a matrícula nº 33.288 do Livro nº 2 do Registro Geral.
+
+Parágrafo único: A área de terra de que trata o caput do art. 2º desta Lei, destinada a
+afetação como sistema de lazer, possui as seguintes medidas e confrontações:
+
+          “Uma área de terras de forma irregular, afetada como Área Institucional, do
+          loteamento denominado “Parque Petrópolis”, situado com frente para a Rua
+          Onze, nesta cidade, distrito, município e comarca de Matão/SP, medindo 75,59
+          m (setenta e cinco metros e cinquenta e nove centímetros) de frente; 109,36 m
+          (cento e nove metros e trinta e seis centímetros) do lado direito; e finalmente
+          50,47 m (cinquenta metros e quarenta e sete centímetros), nos fundos, sendo que
+          na confluência entre a Rua Onze e Avenida Cinco do Residencial Valério
+          Morandi, com raio de 9,00 m (nove metros) mede 17,13 m (dezessete metros e
+          treze centímetros), perfazendo uma área total de 7.546,68 m² (sete mil,
+          quinhentos e quarenta e seis metros e sessenta e oito decímetros quadrados)
+          confrontando pela frente com a referida via pública; do lado esquerdo de quem
+          se situa de frente para o imóvel, confronta com o Sistema de Lazer; do lado
+          direito com a propriedade de Matão Empreendimentos e Participações Ltda; e
+          nos fundos com Área Verde.”
+
+
+                    Art. 3º Fica o Poder Executivo autorizado a efetuar os atos necessários
+para a consecução do objetivo desta Lei.
+
+                     Art. 4° - As despesas inerentes à execução da presente Lei ocorrerão
+por conta de dotação própria do orçamento vigente.
+
+
+                     Art. 5° - Esta Lei entrará em vigor na data da sua publicação,
+revogadas as disposições em contrário.
+
+
+                     Palácio da Independência, aos 12 de agosto de 2026.
+
+
+
+
+                                APARECIDO FERRARI
+                                 Prefeito Municipal
+                                     PREFEITURA MUNICIPAL DE MATÃO
+                                               Palácio da Independência
+
+
+
+            LEI Nº 6.424, DE 12 DE AGOSTO DE 2026.
+            PROJETO DE LEI Nº 0123/2026
+            AUTORIA: Vereadora Fabiana Scardoelli
+            Institui o Programa Territórios em Rede no âmbito do
+            Município de Matão, e dá outras providências.
+
+
+A CÂMARA MUNICIPAL DE MATÃO DECRETA E EU PROMULGO A
+SEGUINTE LEI:
+
+                 Art. 1º Fica instituído, no âmbito do Município de Matão, o
+Programa Territórios em Rede, destinado à integração, sistematização e
+compartilhamento interno das informações relativas aos atendimentos realizados
+entre os equipamentos da política municipal de assistência social e as secretarias
+do município.
+
+                   Art. 2º O Programa Territórios em Rede tem por objetivos:
+
+I – Promover a continuidade do atendimento às famílias e indivíduos em situação
+de vulnerabilidade social;
+II – Evitar a duplicidade de registros e procedimentos administrativos;
+III – Padronizar os fluxos de acompanhamento socioassistencial;
+IV – Fortalecer a articulação entre os equipamentos da rede socioassistencial
+municipal;
+V – Subsidiar ações de vigilância socioassistencial e planejamento de políticas
+públicas;
+VI – Assegurar maior eficiência e integração no atendimento prestado à população.
+
+                   Art. 3º O Programa Territórios em Rede será composto pelos
+órgãos, unidades e serviços vinculados à política municipal de assistência social e
+as secretarias do município.
+
+                    Art. 4º O compartilhamento das informações que dispõe o
+artigo 1° desta Lei, entre os equipamentos integrantes da Administração Pública
+Municipal e as secretarias do município, observará:
+
+I – A proteção integral da dignidade da pessoa humana;
+II – O sigilo profissional;
+III – A Lei Geral de Proteção de Dados Pessoais – LGPD;
+IV – As normas do Sistema Único de Assistência Social – SUAS;
+V – A utilização restrita das informações para fins institucionais e de proteção
+social.
+
+                   Art. 5º A Administração Pública poderá utilizar sistemas,
+plataformas digitais, bancos de dados e ferramentas tecnológicas já existentes para
+implementação das diretrizes previstas nesta Lei.
+
+                    Art. 6º Os atendimentos realizados pelos equipamentos sócio
+assistenciais deverão observar protocolos mínimos de registro, referência e
+contrarreferência, conforme regulamentação da Administração Pública Municipal.
+
+                  Art. 7º A implementação do Programa Territórios em Rede
+observará a disponibilidade orçamentária e financeira da Administração Pública
+Municipal.
+
+                   Art. 8º A Administração Pública Municipal regulamentará esta
+                                       PREFEITURA MUNICIPAL DE MATÃO
+                                                 Palácio da Independência
+
+
+
+Lei no que couber.
+
+                     Art. 9º Esta Lei entra em vigor na data de sua publicação.
+
+
+                     Palácio da Independência, aos 12 de agosto de 2026.
+
+
+
+                             APARECIDO FERRARI
+                              Prefeito Municipal
+                                  PREFEITURA MUNICIPAL DE MATÃO
+                                            Palácio da Independência
+
+
+
+           LEI Nº 6.425, DE 12 DE AGOSTO DE 2026.
+           PROJETO DE LEI Nº 0128/2026
+           AUTORIA: Vereador João Silvério do Carmo Filho
+           Autoriza o Executivo sobre a criação de vaga de
+           embarque e desembarque para motoristas que
+           realizam o serviço de Transporte Individual de
+           Passageiros      oferecidos     e     solicitado
+           exclusivamente por Aplicativos, no Município de
+           Matão e dá outras providências.
+
+
+A CÂMARA MUNICIPAL DE                    MATÃO       DECRETA        E   EU
+PROMULGO A SEGUINTE LEI:
+
+                  Art. 1º Fica autorizado Poder Executivo a criação de vaga
+de embarque e desembarque, no Município de Matão, para motoristas que
+realizam o transporte individual remunerado de passageiros oferecido e
+solicitado exclusivamente por meio de aplicativos, sítios ou plataformas
+tecnológicas ligadas à rede mundial de computadores disponibilizados por
+empresas prestadoras de serviço, após verificados os critérios de
+oportunidade e conveniência.
+
+§1º Poderão ser implantadas no município outras diretrizes não
+especificadas nesta Lei que o Executivo entender necessária para efetiva
+execução.
+
+§2º O Poder Executivo poderá promover ações de conscientização e
+orientação aos usuários de transporte por aplicativo, incentivando a
+utilização dos pontos de embarque e desembarque criados por esta Lei,
+visando evitar a solicitação de paradas em locais proibidos, de risco ou que
+comprometam a segurança viária e a fluidez do trânsito.
+
+                 Art. 2º Poderão ser considerados locais necessários, os de
+grande circulação abaixo elencados como exemplos, dependendo de estudo
+local para implantação:
+
+a) Estação Ferroviária
+b) Terminal Rodoviário
+c) Hospitais
+d) Universidades e escolas
+e) Shoppings
+f) Pontos turísticos como: Parque, Ginásio poliesportivo, praças de eventos,
+entre outros.
+g) Centro expandido da Cidade de Matão
+h) Outros pontos que o Departamento de Trânsito Municipal julgar
+pertinente
+                   Art. 3º Fica autorizado o Poder Executivo, se entender
+necessário, editar por Decreto normas complementares naquilo que couber.
+
+                 Art. 4º As despesas decorrentes da execução desta lei
+                                  PREFEITURA MUNICIPAL DE MATÃO
+                                            Palácio da Independência
+
+
+
+correrão pelas dotações orçamentárias próprias, suplementadas se
+necessário.
+
+                 Art. 5º Esta Lei entra em vigor na data de sua publicação,
+revogadas as disposições em contrário.
+
+
+                 Palácio da Independência, aos 12 de agosto de 2026.
+
+
+
+                        APARECIDO FERRARI
+                         Prefeito Municipal
+                                  PREFEITURA MUNICIPAL DE MATÃO
+                                            Palácio da Independência
+
+
+
+           LEI Nº 6.426, DE 12 DE AGOSTO DE 2026.
+           PROJETO DE LEI Nº 0130/2026
+           AUTORIA: Vereador João Silvério do Carmo Filho
+           O dispositivo viário localizado à Avenida Padre
+           Nelson Antonio Romão, confluência da Avenida
+           28 de agosto na Nova Matão, na cidade de Matão,
+           passa a denominar-se “Dispositivo Viário Aldo
+           Dall’ Acqua.”
+
+
+
+A CÂMARA MUNICIPAL DE                    MATÃO      DECRETA        E   EU
+PROMULGO A SEGUINTE LEI:
+
+
+               Art. 1º O dispositivo viário localizado à Avenida
+Padre Nelson Antonio Romão, confluência da Avenida 28 de
+agosto na Nova Matão, na cidade de Matão, passa a denominar-
+se “Dispositivo Viário Aldo Dall’ Acqua.”
+
+
+                 Art. 2º As despesas decorrentes da execução desta Lei
+correrão por conta das dotações orçamentárias próprias, suplementadas se
+necessário.
+
+
+                 Art. 3º Esta Lei entra em vigor na data de sua publicação,
+revogadas as disposições em contrário.
+
+
+                 Palácio da Independência, aos 12 de agosto de 2026.
+
+
+
+                        APARECIDO FERRARI
+                         Prefeito Municipal
+                                  PREFEITURA MUNICIPAL DE MATÃO
+                                            Palácio da Independência
+
+
+
+           LEI Nº 6.427, DE 12 DE AGOSTO DE 2026.
+           PROJETO DE LEI Nº 0139/2026
+           AUTORIA: Vereadores Haroldo Fernando Gonçalves e
+           Sidinei Calabres
+           Institui diretrizes para a Política Municipal de
+           Atendimento Digno e Desburocratizado aos Animais
+           nos serviços públicos municipais de proteção animal,
+           e dá outras providências.
+
+
+A CÂMARA MUNICIPAL DE MATÃO DECRETA E EU PROMULGO A
+SEGUINTE LEI:
+
+                 Art. 1º Ficam instituídas diretrizes gerais para a Política
+Municipal de Atendimento Digno e Desburocratizado aos Animais no
+âmbito dos serviços públicos municipais de proteção, acolhimento, manejo
+e atendimento animal.
+                 Parágrafo único. Esta Lei aplica-se aos serviços públicos
+municipais voltados à proteção animal, sem prejuízo da observância das
+normas técnicas, sanitárias, éticas e profissionais expedidas pelos órgãos
+competentes.
+
+               Art. 2º São diretrizes da Política Municipal de
+Atendimento Digno e Desburocratizado aos Animais:
+
+I – respeito ao bem-estar animal;
+II – atendimento humanizado aos munícipes responsáveis ou
+comunicantes;
+III – prioridade aos casos que envolvam sofrimento intenso, risco à vida ou
+agravamento relevante do estado de saúde do animal;
+IV – simplificação documental;
+V – vedação de exigências administrativas desproporcionais;
+VI – proteção dos dados pessoais dos munícipes;
+VII – observância da responsabilidade técnica do médico-veterinário;
+VIII – atuação administrativa eficiente, transparente e compatível com a
+capacidade do serviço público municipal.
+
+                Art. 3º. O acesso aos serviços públicos municipais de
+proteção animal não poderá ser condicionado, como regra geral, à
+apresentação de documentos de natureza trabalhista, financeira ou
+patrimonial do munícipe.
+
+§ 1º. Para os fins desta Lei, consideram-se documentos de natureza
+trabalhista, financeira ou patrimonial, entre outros, holerite, carteira de
+trabalho, declaração de imposto de renda, extratos bancários, recibo de
+aluguel, contrato de financiamento imobiliário ou documentos
+equivalentes.
+
+§ 2º. Quando necessária a identificação do munícipe ou a comprovação de
+vínculo com o Município, deverão ser admitidos meios simples e
+proporcionais, como um documento oficial de identificação, comprovante
+                                  PREFEITURA MUNICIPAL DE MATÃO
+                                            Palácio da Independência
+
+
+
+de residência ou outro meio idôneo definido pela Administração.
+
+§ 3º. A exigência de documentos adicionais somente será admissível
+quando houver justificativa objetiva, finalidade pública legítima e
+pertinência direta com o serviço solicitado, observada a legislação de
+proteção de dados pessoais.
+
+                  Art. 4º. Nos casos que indiquem sofrimento intenso, risco
+à vida ou agravamento relevante do estado de saúde do animal, as
+providências administrativas de cadastro, triagem ou complementação
+documental não deverão impedir ou retardar a avaliação inicial cabível,
+conforme a organização do serviço público municipal e a responsabilidade
+técnica profissional aplicável.
+
+                  Art. 5º. A avaliação clínica, a definição de condutas, a
+prescrição, a anestesia, a cirurgia, a internação, a alta, o encaminhamento,
+os registros técnicos e os demais atos próprios da medicina veterinária
+observarão a responsabilidade técnica do profissional habilitado e as
+normas expedidas pelos Conselhos Federal e Regional de Medicina
+Veterinária.
+
+Parágrafo único. Nenhuma disposição desta Lei poderá ser interpretada
+como autorização para afastar, substituir, restringir ou predeterminar a
+autonomia técnica do médico-veterinário responsável pelo atendimento.
+
+                  Art. 6°. Nos procedimentos cirúrgicos, anestésicos,
+internações e demais atendimentos que exijam acompanhamento técnico,
+inclusive castrações, a liberação do animal deverá observar diretriz de alta
+responsável, compatível com seu estado clínico, com a natureza do
+procedimento realizado e com as normas técnicas e éticas aplicáveis à
+medicina veterinária.
+
+§ 1º. A alta, a permanência em observação, a internação, o encaminhamento
+ou a liberação do animal constituem atos sujeitos à avaliação do médico-
+veterinário responsável, vedada sua definição por critério exclusivamente
+administrativo,      econômico    ou    de     conveniência    operacional.
+
+§ 2º. Sempre que houver liberação após procedimento cirúrgico ou
+anestésico, deverão ser prestadas orientações mínimas ao responsável,
+tutor, protetor ou pessoa encarregada do cuidado do animal, especialmente
+quanto aos cuidados pós-operatórios, sinais de alerta e forma de retorno ou
+comunicação em caso de intercorrência.
+
+§ 3º. As informações técnicas essenciais sobre o atendimento, o
+procedimento realizado, a condição de liberação e as orientações prestadas
+deverão ser registradas pelo serviço responsável, na forma das normas
+profissionais aplicáveis.
+
+                 Art. 7º. A Administração Pública Municipal poderá editar
+normas complementares para execução desta Lei, observadas a organização
+administrativa, a capacidade operacional do serviço e as normas técnicas
+                                 PREFEITURA MUNICIPAL DE MATÃO
+                                           Palácio da Independência
+
+
+
+aplicáveis.
+
+                  Art. 8°. O poder executivo poderá regulamentar esta lei
+para sua fiel execução, inclusive, no tocante a substituição de documentos
+pessoais dos tutores pela Carteira Nacional de Identificação Animal.
+
+                 Art. 9º Esta Lei entra em vigor na data de sua publicação.
+
+
+                 Palácio da Independência, aos 12 de agosto de 2026.
+
+
+
+                       APARECIDO FERRARI
+                        Prefeito Municipal
+                             PREFEITURA MUNICIPAL DE MATÃO
+                                       Palácio da Independência
+
+
+
+
+             PORTARIA Nº 16.455, DE 13 DE AGOSTO DE 2026.
+
+             Fica instituída a Comissão Municipal para acompanhamento
+             das atividades do convênio, do PROJETO ESTADUAL DO
+             LEITE – VIVALEITE e das outras providências.
+
+
+
+
+             APARECIDO FERRARI, Prefeito Municipal do Município de
+Matão, Estado de São Paulo, no uso de suas atribuições legais, RESOLVE:
+
+
+
+              Artigo 1º - Fica instituída a Comissão Municipal para
+acompanhamento das atividades do convênio no Município de Matão no
+PROJETO ESTADUAL DO LEITE – VIVALEITE, desenvolvido por meio de
+convênio entre a Prefeitura Municipal de Matão e a Secretaria de
+Desenvolvimento Social do Estado de São Paulo, conforme disposto no
+Decreto n°44.569, de 22 de dezembro de 1.999 e alterações posteriores, as
+seguintes representatividades:
+
+
+
+             I – Representante da Secretaria de Desenvolvimento Social
+             do Estado de São Paulo:
+
+             Titular: NAYARA CAMARGO RUEDA RODRIGUEZ
+
+             Suplente: SELMA APARECIDA DOS SANTOS
+
+
+
+             II – Representante da Prefeitura Municipal na área da Saúde:
+
+             Titular: ORIVALDO ADEMIR REGUIN
+
+             Suplente: VALDIR DE OLIVEIRA
+
+
+
+             III – Representante do Conselho Municipal dos Direitos da
+             Criança e do Adolescente:
+
+             Titular: CAREN CRISTINA COMELLI
+
+             Suplente: MAURÍLIO MARIA DA SILVA
+                            PREFEITURA MUNICIPAL DE MATÃO
+                                      Palácio da Independência
+
+
+
+
+              Artigo 2º - Esta Portaria entrará em vigor na data de sua
+publicação, revogadas as disposições em contrário.
+
+
+          Palácio da Independência, aos 13 de agosto de 2026.
+
+
+
+
+                        APARECIDO FERRARI
+                            Prefeito Municipal
+

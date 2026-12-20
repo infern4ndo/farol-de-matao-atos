@@ -1,0 +1,535 @@
+                                                          PREFEITURA DE MATÃO
+                                                          Palácio da Independência
+                                                          Secretaria de Administração e
+                                                          Finanças
+
+
+
+                         DECRETO Nº 6.029, DE 23 DE JULHO DE 2026.
+                         REGULAMENTA E INSTITUI O NOVO SISTEMA DE EMISSÃO DE NOTA
+                         FISCAL DE SERVIÇOS ELETRÔNICA E DÁ OUTRAS PROVIDÊNCIAS.
+
+                       APARECIDO FERRARI, Prefeito Municipal de Matão, Estado de São Paulo, no
+        uso das atribuições que lhe são conferidas pela Lei Orgânica do Município de Matão; e
+
+                     Considerando a necessidade de acompanhar as evoluções tecnológicas visando
+        oferecer maior facilidade e agilidade nas operações, possibilitando ao fisco municipal
+        ferramentas de controle e fiscalização do ISSQN, com redução de custo operacional,
+                      D E C R E T A:
+
+
+                                                   CAPÍTULO I
+                                 DA NOTA FISCAL DE SERVIÇOS ELETRÔNICA (NFS-e)
+
+                     Artigo 1º. Fica instituída a obrigatoriedade de utilização exclusiva do sistema
+        nacional de emissão da Nota Fiscal de Serviços Eletrônica (NFS-e), doravante denominada
+        NFS-e Nacional, nos termos definidos pelo Comitê Gestor da NFS-e e disponibilizada pela
+        Receita Federal do Brasil (RFB) por meio do ambiente nacional (Portal NFS-e/Web ou Aplicativo
+        Gov.br).
+
+
+                      Artigo 2º. As funcionalidades e as obrigações tributárias relativas à Nota Fiscal
+        de Serviços Eletrônica (NFS-e), no Município de Matão/SP, reger-se-ão pela Lei nº 4.147, de 25
+        de março de 2010 (Código Tributário Municipal – CTM), pelas disposições deste Decreto, pelas
+        normas técnicas e operacionais estabelecidas pelo Comitê Gestor da NFS-e e pelos demais
+        atos normativos que venham a alterá-las ou substituí-las.
+
+                                                        Seção I
+                                                 Das Disposições Gerais
+
+                      Artigo 3º. A Nota Fiscal de Serviços Eletrônica (NFS-e) é o documento ﬁscal de
+        existência exclusivamente digital, gerado e armazenado eletronicamente no Ambiente de Dados
+        Nacional, destinado a documentar as operações de prestação de serviços sujeitas ao ISSQN
+        e/ou IBS.
+                      §1º O modelo da Nota Fiscal de Serviços Eletrônica (NFS-e) observará
+        integralmente o leiaute, as especiﬁcações técnicas e os elementos de dados deﬁnidos no
+        Padrão Nacional da Nota Fiscal de Serviços Eletrônica, em conformidade com as normas
+        expedidas pelo Comitê Gestor da Nota Fiscal de Serviços Eletrônica de Padrão Nacional
+        (CGNFS-e) e pela Secretaria Especial da Receita Federal do Brasil.
+                      §2º O número da NFS-e será gerado eletronicamente, em ordem crescente
+        sequencial, sendo especíﬁco para cada estabelecimento do prestador de serviços.
+                      §3º O preenchimento dos dados da NFS-e é de inteira responsabilidade do
+        prestador de serviços, devendo reﬂetir a realidade da operação.
+                      §4º A classiﬁcação dos serviços obedecerá ao padrão do sistema nacional da
+        nota ﬁscal de serviço eletrônica.
+
+
+
+
+Rua Oreste Bozelli, 1165                                                             16 3383-4077
+Centro • 15990-900 • Matão-SP                                                  www.matao.sp.gov.br
+                                                           PREFEITURA DE MATÃO
+                                                           Palácio da Independência
+                                                           Secretaria de Administração e
+                                                           Finanças
+
+                      Artigo 4º. A emissão da NFS-e depende de prévio credenciamento do prestador
+        de serviços no sistema eletrônico da Administração Tributária Municipal.
+                      §1º O credenciamento fica condicionado à abertura de inscrição municipal no
+        Cadastro Mobiliário, nos termos da legislação tributária vigente.
+                      §2º O credenciamento deferido a um estabelecimento não se estende aos demais
+        do mesmo contribuinte, devendo cada unidade possuir credenciamento próprio, salvo
+        disposição em contrário.
+
+                                                        Seção II
+                                                   Da Emissão da NFS-e
+
+                       Artigo 5º. É obrigatória, para todos os contribuintes prestadores de serviços
+        inscritos no Município de Matão/SP, a partir de 1º de julho de 2026, a emissão da Nota Fiscal de
+        Serviços Eletrônica (NFS-e), exclusivamente no padrão nacional, por ocasião da prestação dos
+        serviços sujeitos à emissão de documento fiscal, por meio do Ambiente Nacional da NFS-e, nos
+        termos do art. 62, § 1º, inciso I, da Lei Complementar Federal nº 214, de 2025, ressalvadas as
+        hipóteses previstas no art. 23 deste Decreto.
+                       §1º A NFS-e deverá ser emitida para cada serviço prestado, sendo vedada a
+        emissão de um único documento fiscal que englobe serviços com diferentes códigos de
+        tributação ou destinados a diferentes tomadores de serviços, ressalvadas as hipóteses
+        expressamente autorizadas em processo administrativo fiscal.
+                       §2º A descrição dos serviços na NFS-e deve ser clara, completa e inteligível,
+        sendo vedada a utilização de termos genéricos que impeçam a perfeita identiﬁcação do fato
+        gerador do imposto.
+
+                      Artigo 6º. Os contribuintes detentores de imunidade ou isenção tributária, bem
+        como aqueles sujeitos a regime de suspensão ou não incidência, não estão dispensados da
+        emissão da NFS-e, devendo identiﬁcar no documento a fundamentação legal do benefício ou do
+        regime diferenciado.
+
+                       Artigo 7º. No caso de serviços sujeitos à retenção do Imposto Sobre Serviços de
+        Qualquer Natureza (ISSQN) na fonte, o prestador deverá, obrigatoriamente, consignar essa
+        condição na Nota Fiscal de Serviços Eletrônica (NFS-e), indicando o valor do imposto a ser
+        retido e a identificação do responsável tributário, sob pena de o imposto ser considerado devido
+        pelo próprio emitente.
+                       Parágrafo único. O destaque da retenção na NFS-e não exime o prestador da
+        responsabilidade solidária pelo pagamento do imposto, caso o tomador não efetue a retenção
+        ou o recolhimento, nos termos da legislação tributária municipal.
+
+                      Artigo 8º. A ausência de emissão da Nota Fiscal de Serviços Eletrônica (NFS-e),
+        quando obrigatória, sujeitará o prestador e o tomador de serviços, conforme sua
+        responsabilidade e participação na infração, às penalidades previstas na legislação tributária
+        municipal, sem prejuízo da exigência do crédito tributário eventualmente devido e dos demais
+        acréscimos legais.
+
+
+                      Artigo 9º. A Nota Fiscal de Serviços Eletrônica (NFS-e) somente será
+        considerada válida para todos os efeitos ﬁscais e jurídicos após a conﬁrmação de sua
+        autorização de uso pelo Ambiente de Dados Nacional.
+
+
+
+
+Rua Oreste Bozelli, 1165                                                              16 3383-4077
+Centro • 15990-900 • Matão-SP                                                   www.matao.sp.gov.br
+                                                           PREFEITURA DE MATÃO
+                                                           Palácio da Independência
+                                                           Secretaria de Administração e
+                                                           Finanças
+
+                     Parágrafo único. A autenticidade da Nota Fiscal de Serviços Eletrônica (NFS-e)
+        poderá ser veriﬁcada no Portal Nacional por qualquer interessado através da chave de acesso
+        ou QR Code impresso na NFS-e.
+
+                                                        Seção III
+                                             Das Formas de Emissão da NFS-e
+
+                        Artigo 10º. A emissão da NFS-e por meio do Sistema Nacional da NFS-e pode
+        ocorrer utilizando-se:
+                        I. Diretamente o Sistema Emissor Nacional, acessível por aplicação
+        disponibilizada pelo Governo Federal; ou
+                        II. A integração eletrônica entre sistema próprio do contribuinte ao ADN,
+        observadas as normas e padrões definidos pelo CGNFS-e.
+                        § 1º. Os contribuintes que optarem pela integração de sistemas próprios ou
+        integrados ao ADN devem adequá-los ao leiaute padronizado da NFS-e, com homologação
+        técnica, responsabilizando-se pela emissão correta e tempestiva, conforme as especificações
+        técnicas definidas pelo CGNFS-e e disponíveis no portal https://www.gov.br/nfse/pt-
+        br/biblioteca/documentacao-tecnica/, ou outro que venha ser instituído pelo CGNFS-e.
+                        § 2º. As formas de acesso ao Sistema Nacional da NFS-e são estabelecidas
+        conforme regras definidas pelo CGNFS-e.
+                        § 3º. Os prestadores de serviços obrigados à emissão da NFS-e devem observar
+        as orientações, perguntas frequentes, manuais, tutoriais e documentação técnica disponíveis no
+        Portal da NFS-e Nacional, acessível por meio do endereço eletrônico https://www.gov.br/nfse/pt-
+        br, ou outro que venha ser instituído pelo CGNFS-e.
+                        § 4º. O suporte normativo, técnico e informativo relativo à utilização do Sistema
+        Emissor Nacional é de competência do CGSNFS-e, cabendo à Administração Tributária
+        Municipal, em caráter subsidiário, apenas prestar apoio aos contribuintes fornecendo
+        esclarecimentos quanto à operação e uso do referido sistema.
+
+                                                         Seção IV
+                                                 Do Cancelamento da NFS-e
+
+                       Artigo 11. A Nota Fiscal de Serviços Eletrônica (NFS-e) poderá ser cancelada
+        pelo emitente, no Ambiente Nacional da NFS-e, no prazo de 1 (um) dia, contado da data de sua
+        emissão, nas seguintes hipóteses:
+                       I – não realização do serviço;
+                       II – duplicidade de emissão para o mesmo fato gerador;
+                       III – erro na emissão.
+                       § 1º Decorrido o prazo previsto no caput, o cancelamento da Nota Fiscal de
+        Serviços Eletrônica (NFS-e) somente poderá ser efetuado mediante Processo Administrativo
+        Fiscal, cujo pedido deverá ser protocolizado no prazo máximo de 15 (quinze) dias, contados da
+        data de emissão da NFS-e, e instruído, obrigatoriamente, com:
+                       I – identiﬁcação da Nota Fiscal de Serviços Eletrônica (NFS-e) a ser cancelada;
+                       II – declaração formal do tomador do serviço, com ﬁrma reconhecida ou
+        assinatura digital, atestando a não execução do serviço, erro na emissão ou a duplicidade da
+        cobrança;
+                       III – no caso de tomador Órgão Público, declaração assinada pelo ordenador de
+        despesa ou autoridade equivalente;
+
+
+
+
+Rua Oreste Bozelli, 1165                                                               16 3383-4077
+Centro • 15990-900 • Matão-SP                                                    www.matao.sp.gov.br
+                                                          PREFEITURA DE MATÃO
+                                                          Palácio da Independência
+                                                          Secretaria de Administração e
+                                                          Finanças
+
+                       IV – Nota Fiscal de Serviços Eletrônica (NFS-e) substituta, emitida para o mesmo
+        tomador de serviços e na mesma competência da nota objeto do cancelamento, quando for o
+        caso.
+                       § 2º Transcorrido o prazo de 15 (quinze) dias previsto no § 1º, toda e qualquer
+        solicitação de cancelamento da Nota Fiscal de Serviços Eletrônica (NFS-e) será indeferida, por
+        decisão de mérito, em razão da perda do prazo regulamentar para o exercício do direito ao
+        cancelamento.
+                       § 3º No curso da análise do pedido de cancelamento, a Administração Tributária
+        poderá exigir a apresentação de documentos, informações e demais meios de prova que julgar
+        necessários à instrução do processo e à apuração dos fatos, mediante intimação fiscal, fixando
+        prazo para seu atendimento, sob pena de julgamento do pedido com base nos elementos
+        constantes dos autos.
+
+                      Artigo 12. O indeferimento do pedido de cancelamento, por insuficiência de
+        documentação ou por decisão de mérito, encerra a instância administrativa, sendo vedada a
+        reabertura do pedido com base nos mesmos fundamentos, salvo a apresentação de fato novo
+        devidamente comprovado.
+
+                                                         Seção VI
+                                                  Da Substituição da NFS-e
+
+                       Artigo 13. A substituição de Nota Fiscal de Serviços Eletrônica (NFS-e) é o
+        procedimento pelo qual o emitente poderá emitir nova NFS-e em substituição à anteriormente
+        emitida, para correção de erro em seus dados, no prazo de 5 (cinco) dias, contados da data de
+        sua emissão, desde que não haja manifestação de aceite ou confirmação pelo tomador ou
+        intermediário, observadas as regras do padrão nacional da NFS-e.
+                       § 1º A substituição deverá ser realizada diretamente pelo emitente, no Ambiente
+        Nacional da NFS-e, com vinculação expressa à NFS-e substituída.
+                       § 2º É vedada a substituição de NFS-e quando não houver identificação do
+        tomador do serviço.
+                       § 3º É vedada a alteração, na NFS-e substituta, dos dados relativos ao tomador
+        do serviço.
+
+                                                          Seção VIII
+                                Da Conﬁrmação e da Rejeição da NFS-e Pelo Tomador de Serviços
+
+                      Artigo 14. O tomador de serviços poderá manifestar-se sobre as NFS-e emitidas
+        em relação a si, registrando no sistema "Rejeição" do documento ﬁscal.
+
+                      Artigo 15. Considera-se Rejeição a manifestação expressa de discordância do
+        tomador quanto ao conteúdo da NFS-e ou à realização do serviço, devendo ser registrada no
+        sistema eletrônico em até 15 (quinze) dias contados a partir da data da emissão.
+                      Parágrafo único. A rejeição deverá ser obrigatoriamente justiﬁcada, apontando-
+        se o motivo da rejeição, tais como:
+                      I – Serviço não prestado;
+                      II – Erro na identiﬁcação do tomador;
+                      III – Incorreção nos valores dos serviços ou das deduções;
+                      IV – Enquadramento indevido do serviço ou da alíquota;
+                      V – Destaque indevido ou omissão da retenção na fonte.
+
+
+
+
+Rua Oreste Bozelli, 1165                                                             16 3383-4077
+Centro • 15990-900 • Matão-SP                                                  www.matao.sp.gov.br
+                                                            PREFEITURA DE MATÃO
+                                                            Palácio da Independência
+                                                            Secretaria de Administração e
+                                                            Finanças
+
+                      Artigo 16. A ausência de manifestação expressa do tomador no prazo
+        estabelecido no art. 15 implicará a confirmação tácita da NFS-e, produzindo efeitos de
+        reconhecimento da operação para fins tributários, com a consolidação da responsabilidade pelo
+        recolhimento do imposto retido ou devido na operação.
+                      Parágrafo único. A confirmação tácita prevista no caput impede o cancelamento
+        posterior da NFS-e pelo prestador, salvo mediante análise da Administração Tributária em
+        processo administrativo fiscal, observado o prazo estabelecido no art. 11, § 1º.
+
+                                                        CAPÍTULO II
+                                            Das Disposições Finais e Transitórias
+
+                     Artigo 17. As seguintes atividades terão tratamento específico complementar no
+        sistema GissOnline Versão 2, conforme suas especificidades:
+                     I - Instituições Financeiras;
+                     II – Pedágios.
+                     Parágrafo Único. O tratamento previsto no “caput” em relação a cada atividade
+        enumerada, poderá ser regulamentado por decreto municipal.
+
+                        Artigo 18. Este Decreto entra em vigor na data de sua publicação, produzindo
+        efeitos a partir de 1º de julho de 2026, revogadas as disposições em contrário, especialmente o
+        Decreto nº 5.567, de 24 de outubro de 2023.
+
+                                Palácio da Independência, aos 23 de julho de 2026.
+
+
+
+
+                                             APARECIDO FERRARI
+                                              Prefeito Municipal
+
+
+
+
+Rua Oreste Bozelli, 1165                                                               16 3383-4077
+Centro • 15990-900 • Matão-SP                                                    www.matao.sp.gov.br
+                                                             PREFEITURA DE MATÃO
+                                                             Palácio da Independência
+                                                             Secretaria de Administração e
+                                                             Finanças
+
+
+                                     EDITAL DE CONVOCAÇÃO Nº 80/2026.
+
+
+                                 A Prefeitura Municipal de Matão, nos termos do Concurso Público
+              nº 05/2023, CONVOCA por meio deste os candidatos habilitados no certame para os
+              cargos abaixo relacionados, devendo comparecer, no prazo improrrogável de 05
+              (cinco) dias, junto ao Departamento de Gestão de Pessoas, localizado à Rua
+              Oreste Bozelli nº 1.165 – Centro, Matão/SP, para manifestar interesse em sua
+              contratação.
+
+               I– Para atender as necessidades:
+
+              CLASS                     NOME                      RG                    CARGO
+
+                                                                            AGENTE DE POLITICAS SOCIAIS –
+                                                                            ASSISTENTE DE ALUNOS – LISTA
+               02º    JORGE PEREIRA DA SILVA                 28.321.145-3
+                                                                                CANDIDATOS NEGROS
+                                                                                    HABILITADOS
+
+
+                                 A presente convocação tem por objetivo o suprimento de emprego
+              público efetivo existente no quadro de pessoal da Prefeitura Municipal de Matão.
+
+
+                                 Na impossibilidade de comparecimento do candidato, este poderá
+              fazer-se representar por Procurador devidamente constituído para tal fim.
+
+
+                                 O não atendimento da presente convocação será considerado
+              desistência, sendo convocado o próximo candidato classificado, visando à
+              continuidade da prestação de serviços à comunidade.
+
+
+
+                                Palácio da Independência, aos 16 de julho de 2026.
+
+
+
+
+                                               APARECIDO FERRARI
+                                                 Prefeito Municipal
+
+
+
+
+Rua Oreste Bozelli, 1165                                                                   16 3383-4077
+Centro • 15990-900 • Matão-SP                                                        www.matao.sp.gov.br
+                                                                  PREFEITURA DE MATÃO
+                                                                  Palácio da Independência
+                                                                  Secretaria de Administração e
+                                                                  Finanças
+
+
+
+
+                                      EDITAL DE CONVOCAÇÃO Nº 81/2026.
+
+                                   A Prefeitura Municipal de Matão, nos termos do Concurso
+              Público nº 01/2023, CONVOCA por meio deste os candidatos habilitados no
+              certame para os cargos abaixo relacionados, devendo comparecer, no
+              prazo improrrogável de 05 (cinco) dias, junto ao Departamento de Gestão
+              de Pessoas, localizado à Rua Oreste Bozelli nº 1.165 – Centro, Matão/SP,
+              para manifestar interesse em sua contratação.
+
+
+              I- Em virtude da desistência do 46° classificado:
+
+                                                                                  AGENTE DE INFRAESTRUTURA –
+               48ª    CLAUDIO SILVA FINOTTI                       29.621.974-5   MOTORISTA DE VEÍCULOS LEVES E
+                                                                                           PESADOS
+
+
+
+                                   A presente convocação tem por objetivo o suprimento de
+              emprego público efetivo existente no quadro de pessoal da Prefeitura
+              Municipal de Matão.
+                                   Na impossibilidade de comparecimento do candidato, este
+              poderá fazer-se representar por Procurador devidamente constituído para tal
+              fim.
+                                   O não atendimento da presente convocação será considerado
+              desistência, sendo convocado o próximo candidato classificado, visando à
+              continuidade da prestação de serviços à comunidade.
+
+
+                                Palácio da Independência, aos 15 de julho de 2026.
+
+
+
+                                              APARECIDO FERRARI
+
+                                                Prefeito Municipal
+
+
+
+
+Rua Oreste Bozelli, 1165                                                                       16 3383-4077
+Centro • 15990-900 • Matão-SP                                                            www.matao.sp.gov.br
+                                                             PREFEITURA DE MATÃO
+                                                             Palácio da Independência
+                                                             Secretaria de Administração e
+                                                             Finanças
+
+
+
+
+                          EDITAL DE DIVULGAÇÃO - HETEROIDENTIFICAÇÃO
+
+
+
+
+                           A Prefeitura Municipal de Matão, nos termos Edital do Concurso
+        Público nº 05/2023, em conformidade com o art. 33 e seguintes Lei Complementar
+        nº 01, de 19 de janeiro de 2023, torna público o resultado do procedimento de
+        heteroidentificação, nos termos que segue:
+
+
+
+
+         CLASSIFICAÇÃO                  NOME                     CARGO                  RESULTADO
+
+
+                 2ª                JORGE PEREIRA DA        AGENTE DE POLÍTICAS
+                                         SILVA           SOCIAIS – ASSISTENTE DE        FAVORÁVEL
+                                                                 ALUNOS
+
+
+
+
+                                Palácio da Independência, aos 21 de julho de 2026.
+
+
+
+
+                                             APARECIDO FERRARI
+                                              Prefeito Municipal
+
+
+
+
+Rua Oreste Bozelli, 1165                                                                 16 3383-4077
+Centro • 15990-900 • Matão-SP                                                      www.matao.sp.gov.br
+                                                                      PREFEITURA DE MATÃO
+                                                                      Palácio da Independência
+                                                                      Secretaria de Administração e
+                                                                      Finanças
+
+                                   RECONHECIMENTO DE IMUNIDADE DE ITBI
+ A Prefeitura Municipal de Matão, por meio do Departamento de Arrecadação e Administração Tributária, torna público
+ o reconhecimento da imunidade do Imposto de Transmissão de Bens Imóveis – ITBI, nos termos do art. 56, § 4° do
+ Código Tributário Municipal, referente às seguintes operações:
+     - Beneficiário: SJOR ADMINISTRACAO DE BENS E PARTICIPACOES LTDA (CNPJ n° 64.156.206/0001-
+          98) - Natureza da Transação: Integralização de Capital Social - Processo n° 6682/2026 - Fundamentação
+          Legal: art. 156, §2º, inciso I, da Constituição Federal - Matrícula: 53.637;
+ O reconhecimento da imunidade se dá sob condição resolutiva, nos termos da legislação vigente.
+
+
+
+                                         EDITAL DE INTIMAÇÃO
+                                    TIAF nº 42/2026 – Processo nº 6903/2026
+ Fica RICARDO RODRIGUES MORGADO (CPF n° 295.***.***-90) INTIMADO(S), nos termos dos arts. 312,
+ inciso III, alínea “a”, 313, inciso III, e 314 do Código Tributário Municipal de Matão, da instauração de Ação
+ Fiscal destinada ao arbitramento da base de cálculo do ITBI relativa a transação imobiliária de sua responsabilidade.
+ A intimação é realizada por meio deste edital, considerando o retorno da correspondência postal sem recebimento
+ do destinatário. O(s) interessado(s) deverá(ão), no prazo de 30 (trinta) dias, contados do dia seguinte à publicação
+ deste edital no órgão oficial de imprensa do Município, apresentar manifestação junto à Administração Tributária
+ Municipal, por meio do Protocolo Digital disponível em www.matao.sp.gov.br. Fica(m), desde já, franqueado(s)
+ ao(s) intimado(s) o acesso aos autos do processo administrativo fiscal, para ciência do inteiro teor e adoção das
+ providências cabíveis.
+                     JÚLIO CESAR DA MAIA - Auditor Fiscal Tributário - Matrícula nº 513694
+
+                                         EDITAL DE INTIMAÇÃO
+                                    TIAF nº 43/2026 – Processo nº 6904/2026
+ Fica RAPHAELA GULLA (CPF n° 299.***.***-70) INTIMADO(S), nos termos dos arts. 312, inciso III, alínea
+ “a”, 313, inciso III, e 314 do Código Tributário Municipal de Matão, da instauração de Ação Fiscal destinada ao
+ arbitramento da base de cálculo do ITBI relativa a transação imobiliária de sua responsabilidade. A intimação é
+ realizada por meio deste edital, considerando o retorno da correspondência postal sem recebimento do
+ destinatário. O(s) interessado(s) deverá(ão), no prazo de 30 (trinta) dias, contados do dia seguinte à publicação deste
+ edital no órgão oficial de imprensa do Município, apresentar manifestação junto à Administração Tributária
+ Municipal, por meio do Protocolo Digital disponível em www.matao.sp.gov.br. Fica(m), desde já, franqueado(s)
+ ao(s) intimado(s) o acesso aos autos do processo administrativo fiscal, para ciência do inteiro teor e adoção das
+ providências cabíveis.
+                      JÚLIO CESAR DA MAIA - Auditor Fiscal Tributário - Matrícula nº 513694
+
+                                         EDITAL DE INTIMAÇÃO
+                                    TIAF nº 44/2026 – Processo nº 6905/2026
+ Fica PABLO RIGUEIRO MASSELANI (CPF n° 310.***.***-95) INTIMADO(S), nos termos dos arts. 312, inciso
+ III, alínea “a”, 313, inciso III, e 314 do Código Tributário Municipal de Matão, da instauração de Ação Fiscal
+ destinada ao arbitramento da base de cálculo do ITBI relativa a transação imobiliária de sua responsabilidade. A
+ intimação é realizada por meio deste edital, considerando o retorno da correspondência postal sem recebimento do
+ destinatário. O(s) interessado(s) deverá(ão), no prazo de 30 (trinta) dias, contados do dia seguinte à publicação deste
+ edital no órgão oficial de imprensa do Município, apresentar manifestação junto à Administração Tributária
+ Municipal, por meio do Protocolo Digital disponível em www.matao.sp.gov.br. Fica(m), desde já, franqueado(s)
+ ao(s) intimado(s) o acesso aos autos do processo administrativo fiscal, para ciência do inteiro teor e adoção das
+ providências cabíveis.
+                      JÚLIO CESAR DA MAIA - Auditor Fiscal Tributário - Matrícula nº 513694
+
+
+
+
+Rua Oreste Bozelli, 1165                                                                              16 3383-4077
+Centro • 15990-900 • Matão-SP                                                                   www.matao.sp.gov.br
+                                                               PREFEITURA DE MATÃO
+                                                               Palácio da Independência
+                                                               Secretaria de Administração e
+                                                               Finanças
+
+
+                                           COMUNICADO VISA
+
+
+ A VIGILÂNCIA SANITÁRIA DE MATÃO torna público a APROVAÇÃO DO LTA Nº 004/2026 (Laudo Técnico
+ de Avaliação) expedido na data de 23/07/2026, em nome de LUTZ & FRANCESCHINI LTDA, no endereço da
+ Avenida Quinze de Novembro, nº 969 – Centro – Matão/SP, cuja responsável legal é ANGELA MARIA
+ FRANCESCHINI LUTZ, a responsável técnica pelo projeto é VALESKA ROBIM DUTRA e a pela execução é
+ TABATA STOROLI GAVIOLI PIRES.
+
+ A referida empresa atuará na atividade com o CNAE 4771-7/02 – Comércio Varejista De Produtos Farmacêuticos,
+ Com Manipulação De Fórmulas.
+
+                                        Matão/SP, 23 de julho de 2026
+
+                                              Atenciosamente,
+                                     JORGE MACIEL PANTOJA JÚNIOR
+                                        Eng.º Civil da VISA MATÃO
+
+
+
+
+                                COMUNICADO DE AUTO DE INFRAÇÃO
+
+          Em cumprimento ao disposto no Art.37 da Lei Federal 6.437 de 20 de agosto de 1977, o
+ departamento de Vigilância Sanitária de Matão/SP, torna pública a seguinte DECISÃO FINAL em
+ Processo Administrativo Sanitário.
+
+ Autuado: Drogaria São Carlos Unidas Ltda
+ CNPJ: 04.784.418/0011-60
+ Localidade: Matão/SP
+ Auto de Infração: AIF nº 00109 de 01/07/2026
+ Decisão Final: AIP nº 054 de 15/07/2026
+
+                                  Matão/SP, 22 de julho de 2026
+                           DEPARTAMENTO DE VIGILÂNCIA SANITÁRIA
+
+
+
+
+Rua Oreste Bozelli, 1165                                                                    16 3383-4077
+Centro • 15990-900 • Matão-SP                                                         www.matao.sp.gov.br
+
