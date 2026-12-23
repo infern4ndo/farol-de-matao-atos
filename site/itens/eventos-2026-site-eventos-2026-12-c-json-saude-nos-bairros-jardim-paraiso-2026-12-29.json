@@ -1,0 +1,25 @@
+{
+ "acao": "criar",
+ "campos": {
+  "data": "2026-12-29",
+  "endereco": "Entre as ruas Mário Pinotti, Tito Burini e Francisco Alberici, Jardim Paraíso",
+  "link": "https://www.matao.sp.gov.br/noticias/geral/programa-saude-nos-bairros-inicia-atendimento-pelo-residencial-vila-florida-e-levara-servicos-de-prevencao-a-toda-matao",
+  "local": "Praça do Jardim Paraíso",
+  "organizador": "Secretaria Municipal de Saúde"
+ },
+ "conteudo": "<p>O programa Saúde nos Bairros, da Secretaria Municipal de Saúde, estará na Praça do Jardim Paraíso na terça-feira, 29 de dezembro. A praça fica entre as ruas Mário Pinotti, Tito Burini e Francisco Alberici. A ação dura dois dias. Veja também: <a href=\"https://faroldematao.com.br/eventos/saude-nos-bairros-jardim-paraiso-2026-12-30/\">30 de dezembro</a>.</p><p>A notícia da Prefeitura não informa o horário nem a lista de serviços desta edição. Na primeira, em 22 e 23 de dezembro, no Residencial Vila Flórida, o atendimento foi anunciado das 8h às 12h e das 13h às 16h, com serviços gratuitos: atendimento odontológico, testes rápidos de HIV, sífilis e hepatites B e C, vacinação e coleta do exame preventivo (Papanicolau) para mulheres de 25 a 64 anos. Vale confirmar com a Secretaria de Saúde antes de ir.</p><p>Fontes: <a href=\"https://www.matao.sp.gov.br/noticias/geral/programa-saude-nos-bairros-inicia-atendimento-pelo-residencial-vila-florida-e-levara-servicos-de-prevencao-a-toda-matao\">notícia da Prefeitura de Matão de 23/12</a> e <a href=\"https://www.matao.sp.gov.br/noticias/geral/prefeitura-lanca-programa-saude-nos-bairros-para-ampliar-o-acesso-aos-servicos-e-incentivar-a-prevencao\">notícia do lançamento do programa</a>.</p>",
+ "imagem": {
+  "alt": "Maleta de primeiros socorros e estetoscópio sobre um banco de praça, diante de árvores",
+  "arquivo": "imagens/20261229-0000-saude-nos-bairros-jardim-paraiso.png",
+  "sha256": "5df52ec75532b06c24ad56aa4239763570651f3f02123252f07c15bccbf97b03"
+ },
+ "resumo": "O programa da Secretaria de Saúde estará na Praça do Jardim Paraíso na terça-feira, 29 de dezembro.",
+ "slug": "saude-nos-bairros-jardim-paraiso-2026-12-29",
+ "termos": {
+  "tipo_evento": [
+   "social"
+  ]
+ },
+ "tipo": "evento",
+ "titulo": "Saúde nos Bairros no Jardim Paraíso"
+}
