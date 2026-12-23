@@ -1,0 +1,30 @@
+{
+ "formato": 1,
+ "pacotes": [
+  {
+   "id": "farol-conteudo",
+   "versao": "1.4.0",
+   "arquivo": "pacotes/farol-conteudo-1.4.0.zip",
+   "sha256": "08b70e63f69d51e0babed89f2bdc6cdd152da9f6de64ed48d02d814b2776b1d1"
+  },
+  {
+   "id": "farol-publicacao",
+   "versao": "1.0.1",
+   "arquivo": "pacotes/farol-publicacao-1.0.1.zip",
+   "sha256": "bd6bfb045fe2b71a76e68ba7d8be3ae2aade9ef96a0f9b0cfd153221333ed999"
+  },
+  {
+   "id": "farol-sincronizacao",
+   "versao": "1.0.0",
+   "arquivo": "pacotes/farol-sincronizacao-1.0.0.zip",
+   "sha256": "a699659b3cbcb0b5abe20bdb505ea3ac405f4e63c346651c40535480386f709a"
+  },
+  {
+   "id": "farol-de-matao",
+   "versao": "2.27.0",
+   "arquivo": "pacotes/farol-de-matao-2.27.0.zip",
+   "sha256": "c1693a0e98604b6d78fb8806e08f8b6f07e34410e8d21349cbacb2c814d4d8c6"
+  }
+ ],
+ "itens": []
+}
