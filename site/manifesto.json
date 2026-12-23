@@ -31,6 +31,16 @@
    "id": "publicacoes/atualizacoes/2026-12-23-teste-da-sincronizacao",
    "arquivo": "itens/publicacoes-atualizacoes-2026-12-23-teste-da-sincronizacao.json",
    "sha256": "e6752d51b1ebec159dd228dbc06bda6ea9b786080030ab0376281418cf1a04c0"
+  },
+  {
+   "id": "publicacoes/atualizacoes/2026-12-23-resumo-13-11-projeto-165",
+   "arquivo": "itens/publicacoes-atualizacoes-2026-12-23-resumo-13-11-projeto-165.json",
+   "sha256": "32fd54733254dd41e461845b2c39db9488aeca579dfa3684b15e3191fb5a252b"
+  },
+  {
+   "id": "atos-lidos/2026",
+   "arquivo": "itens/atos-lidos-2026.json",
+   "sha256": "ebd1797c01ca2c80f0ef424cc48bc565287ff33a5b776aefca0820bf5529874f"
   }
  ]
 }
