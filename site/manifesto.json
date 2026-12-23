@@ -41,6 +41,31 @@
    "id": "atos-lidos/2026",
    "arquivo": "itens/atos-lidos-2026.json",
    "sha256": "ebd1797c01ca2c80f0ef424cc48bc565287ff33a5b776aefca0820bf5529874f"
+  },
+  {
+   "id": "publicacoes/2026/2026-12-25/20261223 0000 servicos-fim-de-ano-2026",
+   "arquivo": "itens/publicacoes-2026-2026-12-25-20261223-0000-servicos-fim-de-ano-2026.json",
+   "sha256": "f96ddd6c2116de0664b10b3ed600c286a22565b89a06082230466f03ab9a4467"
+  },
+  {
+   "id": "eventos/2026/site/eventos-2026-12-c.json#saude-nos-bairros-jardim-paraiso-2026-12-29",
+   "arquivo": "itens/eventos-2026-site-eventos-2026-12-c-json-saude-nos-bairros-jardim-paraiso-2026-12-29.json",
+   "sha256": "546f474aaa25b9271f98c66074b6aef2d6c87d0e6157c7e3a03c6387e0113ecc"
+  },
+  {
+   "id": "eventos/2026/site/eventos-2026-12-c.json#saude-nos-bairros-jardim-paraiso-2026-12-30",
+   "arquivo": "itens/eventos-2026-site-eventos-2026-12-c-json-saude-nos-bairros-jardim-paraiso-2026-12-30.json",
+   "sha256": "2154c27042648f55582f5f26f09f4a0ac88d662d0407e6be2a84ddc1072e68cd"
+  },
+  {
+   "id": "publicacoes/atualizacoes/2026-12-23-saude-nos-bairros-22-12",
+   "arquivo": "itens/publicacoes-atualizacoes-2026-12-23-saude-nos-bairros-22-12.json",
+   "sha256": "b35c16c7c1a62ee321530dfa23f753ca528a5820e1eb3e79997ff521e62fd2d6"
+  },
+  {
+   "id": "publicacoes/atualizacoes/2026-12-23-saude-nos-bairros-23-12",
+   "arquivo": "itens/publicacoes-atualizacoes-2026-12-23-saude-nos-bairros-23-12.json",
+   "sha256": "23c1bfe7401295fce120da340af7c73146bcabe377658f2569a78eaea9444c67"
   }
  ]
 }

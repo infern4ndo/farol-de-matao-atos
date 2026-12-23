@@ -1,0 +1,23 @@
+{
+ "acao": "criar",
+ "campos": {
+  "fontes": "Prefeitura – notícia de 23/12/2026 | https://www.matao.sp.gov.br/noticias/geral/atencao-prefeitura-informa-como-funcionarao-os-servicos-assistenciais-de-saude-meio-ambiente-neste-fim-de-ano-1\nCâmara – notícia de 22/12/2026 | https://www.camaramatao.sp.gov.br/portal/noticias/0/3/9092/camara-municipal-de-matao-entra-em-recesso-administrativo-e-parlamentar/\n"
+ },
+ "conteudo": "<!-- wp:paragraph -->\n<p>A Prefeitura de Matão divulgou nesta quarta-feira, 23 de dezembro, como ficam a coleta de lixo e parte dos serviços de saúde e de assistência social no Natal e no Ano-Novo. Os feriados são 25 de dezembro e 1º de janeiro. Os pontos facultativos são 24, 26, 27 e 31 de dezembro de 2026 e 2 e 3 de janeiro de 2027.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Coleta de lixo</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><strong>Sem coleta:</strong> 25 de dezembro (sexta-feira) e 1º de janeiro (sexta-feira).</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Onde o caminhão passa aos sábados:</strong> a coleta será no domingo, em 27 de dezembro e em 3 de janeiro.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Saúde</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><strong>UBS do Centro de Saúde II:</strong> abre das 7h às 19h nos feriados e nos pontos facultativos. Fica na Avenida 28 de Agosto, 465, no Centro. Telefone: (16) 3383-4900.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Oxigênio em casa:</strong> pacientes que usam oxigenoterapia domiciliar têm suporte pelo telefone 0800 709 9001.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>A notícia da Prefeitura não informa o horário das outras unidades de saúde.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Assistência social</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><strong>Pessoas em situação de vulnerabilidade social:</strong> os casos podem ser comunicados à Associação Pão Nosso (Renascer), pelo telefone (16) 3504-1711.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Câmara</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><strong>Expediente administrativo:</strong> parou às 12h de 22 de dezembro e volta na segunda-feira, 4 de janeiro, às 8h.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Sessões ordinárias:</strong> voltam em 2 de fevereiro, às 9h.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->",
+ "data": "2026-12-23",
+ "imagem": {
+  "alt": "Lixeira com rodas e quatro sacos de lixo amarrados sobre uma calçada",
+  "arquivo": "imagens/20261223-0000-servicos-fim-de-ano-2026.png",
+  "sha256": "ff6579bff5de1f81e652e78ec4694c15455fad21d5694e3c0d374c29b0298e95"
+ },
+ "resumo": "Não há coleta de lixo em 25/12 e 1º/01, e a UBS do Centro de Saúde II abre das 7h às 19h nos feriados e pontos facultativos.",
+ "slug": "servicos-fim-de-ano-2026",
+ "termos": {
+  "tema": [
+   "Saúde",
+   "Meio ambiente"
+  ]
+ },
+ "tipo": "post",
+ "titulo": "Coleta de lixo, posto de saúde e Câmara: o que funciona no fim de ano em Matão"
+}
