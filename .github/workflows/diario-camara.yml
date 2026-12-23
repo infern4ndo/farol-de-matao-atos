@@ -1,0 +1,51 @@
+name: Diário Oficial da Câmara
+
+# DESLIGADA. Para ligar, depois da autorização da Câmara (ver rotinas/README.md):
+#   1. em rotinas/diario_camara.json, "autorizado": true e a referência da autorização;
+#   2. aqui, retirar o "#" das três linhas de "schedule".
+on:
+  # schedule:
+  #   - cron: '17 12,17,20 * * 1-5'   # 9h17, 14h17 e 17h17 em Brasília, antes da captação das 18h47
+  #   - cron: '17 12 * * 6'
+  workflow_dispatch:
+  pull_request:
+    paths: ['rotinas/**', '.github/workflows/diario-camara.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  testes:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: python3 -m unittest discover -s rotinas/testes
+
+  buscar:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    concurrency:
+      group: diario-camara
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Buscar as edições novas
+        run: python3 rotinas/diario_camara.py
+      - name: Gravar no acervo
+        # Só a pasta fontes/ é gravada. A pasta site/, que o site do Farol aplica, nunca é tocada aqui.
+        run: |
+          git add fontes
+          if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Diário Oficial da Câmara: edição nova"
+          git pull --rebase origin main
+          git push origin HEAD:main
