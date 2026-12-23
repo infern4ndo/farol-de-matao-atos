@@ -15,9 +15,9 @@
   },
   {
    "id": "farol-sincronizacao",
-   "versao": "1.0.0",
-   "arquivo": "pacotes/farol-sincronizacao-1.0.0.zip",
-   "sha256": "a699659b3cbcb0b5abe20bdb505ea3ac405f4e63c346651c40535480386f709a"
+   "versao": "1.0.1",
+   "arquivo": "pacotes/farol-sincronizacao-1.0.1.zip",
+   "sha256": "fcb573d9d1bf573a7f279565184bd16ca5304238a1544a7843bd86b5286a75b4"
   },
   {
    "id": "farol-de-matao",
@@ -26,5 +26,11 @@
    "sha256": "c1693a0e98604b6d78fb8806e08f8b6f07e34410e8d21349cbacb2c814d4d8c6"
   }
  ],
- "itens": []
+ "itens": [
+  {
+   "id": "publicacoes/atualizacoes/2026-12-23-teste-da-sincronizacao",
+   "arquivo": "itens/publicacoes-atualizacoes-2026-12-23-teste-da-sincronizacao.json",
+   "sha256": "e6752d51b1ebec159dd228dbc06bda6ea9b786080030ab0376281418cf1a04c0"
+  }
+ ]
 }
