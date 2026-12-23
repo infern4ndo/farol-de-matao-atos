@@ -3,7 +3,7 @@
 Este repositório guarda as fontes primárias usadas pelo
 [Farol de Matão](https://faroldematao.com.br/): os PDFs e os textos dos atos
 oficiais da Prefeitura e da Câmara Municipal de Matão (SP). As matérias ficam
-no site; aqui fica só o documento original. Em caso de divergência, vale a
+no site; aqui fica o documento original. Em caso de divergência, vale a
 publicação oficial.
 
 ## Organização
@@ -27,5 +27,11 @@ fontes/
 - `edicoes.csv` liga cada edição ao link original e à quantidade de atos
   captados. A lista de todos os atos lidos, um a um, está na página
   [Fontes oficiais](https://faroldematao.com.br/fontes-oficiais/) do site.
+
+## Pasta `site/`
+
+Guarda o que o próprio site lê e aplica: os textos já aprovados, com as suas
+imagens, e as versões do tema e dos plugins do Farol. É gerada por um script;
+não edite à mão. O `manifesto.json` traz o SHA-256 de cada arquivo.
 
 Toda mudança entra por pull request.
