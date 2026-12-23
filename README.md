@@ -34,4 +34,10 @@ Guarda o que o próprio site lê e aplica: os textos já aprovados, com as suas
 imagens, e as versões do tema e dos plugins do Farol. É gerada por um script;
 não edite à mão. O `manifesto.json` traz o SHA-256 de cada arquivo.
 
-Toda mudança entra por pull request.
+## Pasta `rotinas/`
+
+Traz a rotina que leva o Diário Oficial da Câmara para este acervo, hoje
+desligada. Ver [`rotinas/README.md`](rotinas/README.md).
+
+Toda mudança entra por pull request, salvo a gravação dessa rotina, quando
+ligada, que só alcança a pasta `fontes/`.
