@@ -96,6 +96,11 @@
    "id": "atos-lidos/2021",
    "arquivo": "itens/atos-lidos-2021.json",
    "sha256": "551ebbd8c9d3242538ef9724869bc63669bf666eb1b6e6b3ef37254c7942419a"
+  },
+  {
+   "id": "atos-lidos/2020",
+   "arquivo": "itens/atos-lidos-2020.json",
+   "sha256": "cccea7025d4a1032b419c78cf25c352f2845a3c065b970ce127483febd29f9b9"
   }
  ]
 }
