@@ -83,9 +83,14 @@
    "sha256": "4a25ad736761cb2780c4589286c2dac248230f05e7adf26fc20a3a33d789a778"
   },
   {
+   "id": "atos-lidos/2022",
+   "arquivo": "itens/atos-lidos-2022.json",
+   "sha256": "933990e331f601a2c834f804a982fb5be7cc008c70847b0f41e23d7af8227861"
+  },
+  {
    "id": "atos-lidos/2023",
    "arquivo": "itens/atos-lidos-2023.json",
-   "sha256": "3974aec2945838a1c0c803ffccb149f50656de684af2d5212f10a13e6e90ca76"
+   "sha256": "2c90f5b8aa4aaf558395e87fa5ec50f3c67b432ed859bb14a141c7efdd2e323d"
   }
  ]
 }
