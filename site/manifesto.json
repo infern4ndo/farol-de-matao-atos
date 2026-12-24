@@ -21,9 +21,9 @@
   },
   {
    "id": "farol-de-matao",
-   "versao": "2.29.0",
-   "arquivo": "pacotes/farol-de-matao-2.29.0.zip",
-   "sha256": "4f416ca3dcdb237a100566baa465bac5805df7e4b86145d8f81468f0a14a2b13"
+   "versao": "2.29.1",
+   "arquivo": "pacotes/farol-de-matao-2.29.1.zip",
+   "sha256": "cf6c4940b79298ebd6b72af73cb3b51f313e567d40108c9b2ccf8a0bac8a0eb6"
   }
  ],
  "itens": [
@@ -66,6 +66,11 @@
    "id": "publicacoes/atualizacoes/2026-12-23-saude-nos-bairros-23-12",
    "arquivo": "itens/publicacoes-atualizacoes-2026-12-23-saude-nos-bairros-23-12.json",
    "sha256": "23c1bfe7401295fce120da340af7c73146bcabe377658f2569a78eaea9444c67"
+  },
+  {
+   "id": "atos-lidos/2025",
+   "arquivo": "itens/atos-lidos-2025.json",
+   "sha256": "bd5143ca5762d23d0eeee2d47b3a53e29ea89eebdef35e5a6fcdb5ff962e2627"
   }
  ]
 }
