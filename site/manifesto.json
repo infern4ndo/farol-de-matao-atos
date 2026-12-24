@@ -81,6 +81,11 @@
    "id": "publicacoes/2026/2026-12-25/20261224 0000 boas-festas-2027",
    "arquivo": "itens/publicacoes-2026-2026-12-25-20261224-0000-boas-festas-2027.json",
    "sha256": "4a25ad736761cb2780c4589286c2dac248230f05e7adf26fc20a3a33d789a778"
+  },
+  {
+   "id": "atos-lidos/2023",
+   "arquivo": "itens/atos-lidos-2023.json",
+   "sha256": "3974aec2945838a1c0c803ffccb149f50656de684af2d5212f10a13e6e90ca76"
   }
  ]
 }
