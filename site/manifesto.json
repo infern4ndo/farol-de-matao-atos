@@ -3,9 +3,9 @@
  "pacotes": [
   {
    "id": "farol-conteudo",
-   "versao": "1.6.0",
-   "arquivo": "pacotes/farol-conteudo-1.6.0.zip",
-   "sha256": "2adbfafc6ac7c7defe1cc7b8318311e0bfb8820aeb245b84a1df3d0ceef9de2c"
+   "versao": "1.6.1",
+   "arquivo": "pacotes/farol-conteudo-1.6.1.zip",
+   "sha256": "868f72f609dfd9c798886568295e0ac795e24d808866605afeca592f3676c5ec"
   },
   {
    "id": "farol-publicacao",
@@ -70,7 +70,7 @@
   {
    "id": "atos-lidos/2025",
    "arquivo": "itens/atos-lidos-2025.json",
-   "sha256": "eff6b3fabea7da6906c6369f9efd8eb37873762204d56601c92e88e080e62c2a"
+   "sha256": "af94b1a7c70c46e921ecb2d669711765479f192c54ba67becf2dd012e1e98110"
   }
  ]
 }
