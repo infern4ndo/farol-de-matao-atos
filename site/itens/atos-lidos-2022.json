@@ -1,0 +1,7 @@
+{
+ "acao": "atos_lidos",
+ "planilha": {
+  "arquivo": "planilhas/atos-lidos-2022.csv",
+  "sha256": "de52f83a78e9987db64a5a4921fe2075b44cd425ffccc0c62a06a79f4980e46a"
+ }
+}
