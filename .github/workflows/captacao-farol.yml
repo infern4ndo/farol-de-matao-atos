@@ -1,0 +1,81 @@
+name: Captação diária do Farol de Matão
+
+on:
+  schedule:
+    - cron: '5 18 * * *'
+      timezone: America/Sao_Paulo
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: captacao-farol
+  cancel-in-progress: false
+
+jobs:
+  baixar:
+    name: Baixar atos e atualizar controles
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - name: Abrir o repositório
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Baixar arquivos da Prefeitura
+        id: prefeitura
+        continue-on-error: true
+        run: python captacao/baixar.py --fonte prefeitura --minutos 25
+
+      - name: Baixar diários da Câmara
+        id: camara
+        continue-on-error: true
+        run: python captacao/baixar.py --fonte camara --minutos 25
+
+      - name: Gravar arquivos e controles no GitHub
+        if: always()
+        env:
+          RAMO: ${{ github.event.repository.default_branch }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "Farol de Matão"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- prefeitura-atos camara-diarios
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Atualizar downloads do Farol de Matão"
+          for tentativa in 1 2 3; do
+            git fetch origin "$RAMO"
+            git rebase "origin/$RAMO"
+            if git push origin "HEAD:$RAMO"; then
+              exit 0
+            fi
+          done
+          exit 1
+
+      - name: Preservar downloads se a gravação falhar
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: captacao-pendente-${{ github.run_id }}
+          path: |
+            prefeitura-atos/
+            camara-diarios/
+          retention-days: 30
+
+      - name: Sinalizar falhas de captação
+        if: steps.prefeitura.outcome == 'failure' || steps.camara.outcome == 'failure'
+        run: |
+          echo 'Houve falhas de acesso ou transferência. Os arquivos já baixados foram preservados; as pendências serão tentadas na próxima rodada.'
+          exit 1
