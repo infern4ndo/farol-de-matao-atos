@@ -3,9 +3,9 @@
  "pacotes": [
   {
    "id": "farol-conteudo",
-   "versao": "1.6.1",
-   "arquivo": "pacotes/farol-conteudo-1.6.1.zip",
-   "sha256": "868f72f609dfd9c798886568295e0ac795e24d808866605afeca592f3676c5ec"
+   "versao": "1.6.2",
+   "arquivo": "pacotes/farol-conteudo-1.6.2.zip",
+   "sha256": "79910088145b1680232ed782e7a24b85bb9dd121929d34218cd0329091861130"
   },
   {
    "id": "farol-publicacao",
@@ -43,16 +43,6 @@
    "sha256": "ebd1797c01ca2c80f0ef424cc48bc565287ff33a5b776aefca0820bf5529874f"
   },
   {
-   "id": "atos-lidos/2025",
-   "arquivo": "itens/atos-lidos-2025.json",
-   "sha256": "af94b1a7c70c46e921ecb2d669711765479f192c54ba67becf2dd012e1e98110"
-  },
-  {
-   "id": "atos-lidos/2024",
-   "arquivo": "itens/atos-lidos-2024.json",
-   "sha256": "746e11f881e488b18d38d853b8ec2c9ec306a493b6e5d190ffd3bd0c9cfb30f0"
-  },
-  {
    "id": "publicacoes/2026/2026-12-25/20261223 0000 servicos-fim-de-ano-2026",
    "arquivo": "itens/publicacoes-2026-2026-12-25-20261223-0000-servicos-fim-de-ano-2026.json",
    "sha256": "f96ddd6c2116de0664b10b3ed600c286a22565b89a06082230466f03ab9a4467"
@@ -83,29 +73,39 @@
    "sha256": "4a25ad736761cb2780c4589286c2dac248230f05e7adf26fc20a3a33d789a778"
   },
   {
-   "id": "atos-lidos/2022",
-   "arquivo": "itens/atos-lidos-2022.json",
-   "sha256": "933990e331f601a2c834f804a982fb5be7cc008c70847b0f41e23d7af8227861"
-  },
-  {
-   "id": "atos-lidos/2023",
-   "arquivo": "itens/atos-lidos-2023.json",
-   "sha256": "2c90f5b8aa4aaf558395e87fa5ec50f3c67b432ed859bb14a141c7efdd2e323d"
-  },
-  {
-   "id": "atos-lidos/2021",
-   "arquivo": "itens/atos-lidos-2021.json",
-   "sha256": "551ebbd8c9d3242538ef9724869bc63669bf666eb1b6e6b3ef37254c7942419a"
-  },
-  {
    "id": "atos-lidos/2019",
    "arquivo": "itens/atos-lidos-2019.json",
-   "sha256": "58d2d0c6c5fa3c4a57f278d8b08d56d308e02e5d3d54db7ed1d4ae4cf205caf7"
+   "sha256": "32e4b708e1b17ba41a3dfe4b915be2e0e4b7d5ff07a6d98fb628a203abcde714"
   },
   {
    "id": "atos-lidos/2020",
    "arquivo": "itens/atos-lidos-2020.json",
-   "sha256": "fd1b1e1f1be88637bf75508d7e5f355d430b1d8cd78e02f8d86d17cab5f7ae5b"
+   "sha256": "ec1f56f2e73a7c04d6495a4f1d7a431df1850903e0ccd7b2416e9dc45764a10d"
+  },
+  {
+   "id": "atos-lidos/2021",
+   "arquivo": "itens/atos-lidos-2021.json",
+   "sha256": "57a6e088bf3a38062dc2e439a65e9977efea96a1241ab64fb27be83d72a17053"
+  },
+  {
+   "id": "atos-lidos/2022",
+   "arquivo": "itens/atos-lidos-2022.json",
+   "sha256": "5ed86317bf9ec37d7e7d35ca6d916b72ee7a0a82bea4bab1fa1a82c6c5c9eeee"
+  },
+  {
+   "id": "atos-lidos/2023",
+   "arquivo": "itens/atos-lidos-2023.json",
+   "sha256": "4c04508337d354647ebe695ca018098ae2f7a937f3cc513e001bb241c423035f"
+  },
+  {
+   "id": "atos-lidos/2024",
+   "arquivo": "itens/atos-lidos-2024.json",
+   "sha256": "c9c2b52f82dbfdb5ac9fcffe2c2988ac4472fe0de4b5f86a45be3c424f9d89bd"
+  },
+  {
+   "id": "atos-lidos/2025",
+   "arquivo": "itens/atos-lidos-2025.json",
+   "sha256": "cc94339a3c49cf33ebde269e46c102ad48ed55ed60e1910c89bb82facfa1f442"
   }
  ]
 }
