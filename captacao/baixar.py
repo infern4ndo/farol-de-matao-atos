@@ -169,10 +169,51 @@ class Controle:
             self.linhas = list(leitor)
 
     def concluido(self, pagina):
-        return any(l["pagina_origem"] == pagina and l["item_concluido"] == "sim" for l in self.linhas)
+        return any(l["pagina_origem"] == pagina and l["item_concluido"] == "sim" and self.arquivo_presente(l) for l in self.linhas)
+
+    def arquivo_presente(self, linha):
+        caminho = (self.pasta / linha["arquivo"]).resolve()
+        return caminho.is_relative_to(RAIZ.resolve()) and caminho.is_file()
+
+    def localizar(self, url):
+        return next((l for l in self.linhas if l["url_download"] == url and self.arquivo_presente(l)), None)
 
     def registrado(self, pagina, url):
-        return any(l["pagina_origem"] == pagina and l["url_download"] == url for l in self.linhas)
+        return self.localizar(url) is not None
+
+    def incorporar_acervo(self):
+        fonte = "Prefeitura" if self.pasta.name == "prefeitura-atos" else "Câmara"
+        total = 0
+        for indice in sorted((RAIZ / "fontes").glob("*/edicoes.csv")):
+            with indice.open(encoding="utf-8-sig", newline="") as arquivo:
+                for entrada in csv.DictReader(arquivo):
+                    relativo = entrada.get("pdf", "")
+                    if entrada.get("fonte") != fonte or not relativo:
+                        continue
+                    existente = (RAIZ / relativo).resolve()
+                    if not existente.is_relative_to((RAIZ / "fontes").resolve()) or not existente.is_file():
+                        continue
+                    referencia = "../" + existente.relative_to(RAIZ.resolve()).as_posix()
+                    if any(l["arquivo"] == referencia for l in self.linhas):
+                        continue
+                    origem = entrada.get("link_original", "")
+                    if not origem:
+                        continue
+                    url_permitida(origem)
+                    pagina = origem if fonte == "Câmara" else ""
+                    anterior = next((l for l in self.linhas if pagina and l["pagina_origem"] == pagina), None)
+                    # O índice informa a semana editorial, não a publicação ou o
+                    # download. Preservar apenas uma data de publicação já conhecida.
+                    registro = dict(zip(CAMPOS, ["", anterior["publicado_em"] if anterior else "", entrada["edicao"], referencia, origem if fonte == "Prefeitura" else "", pagina, "sim"]))
+                    if anterior is not None:
+                        anterior.update(registro)
+                    else:
+                        self.linhas.append(registro)
+                    total += 1
+        if total:
+            self.salvar()
+            print(f"Acervo existente: {total} referências incorporadas ao controle de {fonte}.", flush=True)
+        return total
 
     def salvar(self):
         temporario = self.caminho.with_suffix(".tmp")
@@ -186,7 +227,15 @@ class Controle:
         if not links:
             raise ValueError("Nenhum link de download encontrado em " + pagina)
         for url in dict.fromkeys(links):
-            if self.registrado(pagina, url):
+            existente = self.localizar(url)
+            if existente is not None:
+                if existente["pagina_origem"] != pagina:
+                    if existente["pagina_origem"]:
+                        existente = existente.copy()
+                        self.linhas.append(existente)
+                    existente.update(pagina_origem=pagina, publicado_em=data, titulo=titulo, item_concluido="nao")
+                    self.salvar()
+                print("Reaproveitado do acervo: " + existente["arquivo"], flush=True)
                 continue
             sufixo = Path(urllib.parse.unquote(urllib.parse.urlsplit(url).path)).suffix.lower()
             if not re.fullmatch(r"\.[a-z0-9]{1,6}", sufixo):
@@ -316,9 +365,11 @@ def main():
     try:
         if args.fonte == "prefeitura":
             controle = Controle("prefeitura-atos", "prefeitura-atos.txt")
+            controle.incorporar_acervo()
             prefeitura(rede, controle)
         else:
             controle = Controle("camara-diarios", "camara-diarios.txt")
+            controle.incorporar_acervo()
             camara(rede, controle, args.ano_inicial_camara)
     except FimDaRodada:
         print("Limite da rodada atingido; os downloads registrados ficam salvos e os restantes serão retomados na próxima execução.", flush=True)
