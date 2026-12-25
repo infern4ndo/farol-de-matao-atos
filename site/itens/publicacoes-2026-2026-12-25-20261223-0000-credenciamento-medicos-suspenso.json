@@ -1,0 +1,29 @@
+{
+ "acao": "criar",
+ "campos": {
+  "data_publicacao": "2026-12-23",
+  "fonte_nome": "Prefeitura – Comunicado nº 152/2026",
+  "fonte_url": "https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_23122026171217.pdf",
+  "numero": "Comunicado nº 152/2026",
+  "situacao_obs": "credenciamento sem data para ser retomado",
+  "status": "Suspenso"
+ },
+ "conteudo": "<!-- wp:paragraph -->\n<p>A Prefeitura de Matão suspendeu, em 23 de dezembro, o credenciamento de médicos e empresas para prestar serviços médicos especializados à Secretaria Municipal de Saúde. A suspensão é <em>sine die</em>, ou seja, sem data marcada para a retomada.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>O credenciamento é o procedimento em que a Prefeitura cadastra os interessados que cumprem as exigências do edital, para depois contratar os serviços. Este é o Credenciamento nº 002/2026, com edital de 26 de novembro de 2026, aberto a profissionais e a pessoas jurídicas.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Segundo o comunicado, a decisão veio depois de um memorando enviado no mesmo dia pelo secretário municipal de Saúde. O texto não explica o motivo da suspensão.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>O comunicado também não informa quais especialidades estavam no edital, o que acontece com quem já apresentou documentos nem se há efeito sobre as consultas já marcadas.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>O ato em resumo</strong></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Ato: Comunicado nº 152/2026, de 23/12/2026, assinado pelo prefeito Aparecido Ferrari</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Origem: Prefeitura, a partir do Memorando Interno nº 214/2026, do secretário municipal de Saúde</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>O que faz: suspende o Credenciamento nº 002/2026, de serviços médicos especializados</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Prazo: sem data para a retomada</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Documento oficial: <a href=\"https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_23122026171217.pdf\">Comunicado nº 152/2026 (PDF)</a></li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->",
+ "data": "2026-12-23",
+ "imagem": {
+  "alt": "Estetoscópio sobre uma prancheta com papéis em uma mesa, com uma cadeira vazia ao fundo",
+  "arquivo": "imagens/20261223-0000-credenciamento-medicos-suspenso.png",
+  "sha256": "e167594d59e73fca7b5ef20ede06eb71e12123465c57ad596d4e1329b0e18ea3"
+ },
+ "resumo": "A seleção de profissionais e empresas para atender a rede municipal de saúde parou sem data para ser retomada.",
+ "termos": {
+  "tema": [
+   "Saúde"
+  ],
+  "tipo_ato": [
+   "Comunicado"
+  ]
+ },
+ "tipo": "ato_oficial",
+ "titulo": "Prefeitura suspende credenciamento de médicos especialistas"
+}
