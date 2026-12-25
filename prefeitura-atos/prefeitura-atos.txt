@@ -1,1 +1,68 @@
 baixado_em	publicado_em	titulo	arquivo	url_download	pagina_origem	item_concluido
+		Atos Oficiais 09.01	../fontes/2026/prefeitura/2026-01-09-atos-oficiais-09-01.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_09012026123351.pdf		sim
+		Atos Oficiais 16.01	../fontes/2026/prefeitura/2026-01-16-atos-oficiais-16-01.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_16012026100606.pdf		sim
+		Atos Oficiais 23.01	../fontes/2026/prefeitura/2026-01-23-atos-oficiais-23-01.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_23012026092250.pdf		sim
+		Atos Oficiais 30.01	../fontes/2026/prefeitura/2026-01-30-atos-oficiais-30-01.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_30012026085047.pdf		sim
+		Atos Oficiais 06.02	../fontes/2026/prefeitura/2026-02-06-atos-oficiais-06-02.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_06022026101015.pdf		sim
+		Atos Oficiais 13.02	../fontes/2026/prefeitura/2026-02-13-atos-oficiais-13-02.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_13022026082115.pdf		sim
+		Atos Oficiais 20.02	../fontes/2026/prefeitura/2026-02-20-atos-oficiais-20-02.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_20022026091651.pdf		sim
+		Atos Oficiais 27.02	../fontes/2026/prefeitura/2026-02-27-atos-oficiais-27-02.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_27022026082530.pdf		sim
+		Atos Oficiais 06.03	../fontes/2026/prefeitura/2026-03-06-atos-oficiais-06-03.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_06032026084715.pdf		sim
+		Atos Oficiais 13.03	../fontes/2026/prefeitura/2026-03-13-atos-oficiais-13-03.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_13032026081232.pdf		sim
+		Atos Oficiais 20.03	../fontes/2026/prefeitura/2026-03-20-atos-oficiais-20-03.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_20032026083805.pdf		sim
+		Atos Oficiais 27.03	../fontes/2026/prefeitura/2026-03-27-atos-oficiais-27-03.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_27032026102011.pdf		sim
+		Atos Oficiais 02.04	../fontes/2026/prefeitura/2026-04-02-atos-oficiais-02-04.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_02042026081149.pdf		sim
+		Atos Oficiais 10.04	../fontes/2026/prefeitura/2026-04-10-atos-oficiais-10-04.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_10042026091123.pdf		sim
+		Atos Oficiais 17.04	../fontes/2026/prefeitura/2026-04-17-atos-oficiais-17-04.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_17042026092129.pdf		sim
+		Atos Oficiais 24.04	../fontes/2026/prefeitura/2026-04-24-atos-oficiais-24-04.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_24042026081548.pdf		sim
+		Atos Oficiais 30.04	../fontes/2026/prefeitura/2026-04-30-atos-oficiais-30-04.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_30042026084535.pdf		sim
+		Atos Oficiais 08.05	../fontes/2026/prefeitura/2026-05-08-atos-oficiais-08-05.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_08052026084542.pdf		sim
+		Atos Oficiais 15.05	../fontes/2026/prefeitura/2026-05-15-atos-oficiais-15-05.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_15052026082811.pdf		sim
+		Atos Oficiais 22.05	../fontes/2026/prefeitura/2026-05-22-atos-oficiais-22-05.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_22052026124004.pdf		sim
+		Atos Oficiais 29.05	../fontes/2026/prefeitura/2026-05-29-atos-oficiais-29-05.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_29052026083901.pdf		sim
+		Atos Oficiais 05.06	../fontes/2026/prefeitura/2026-06-05-atos-oficiais-05-06.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_08062026110608.pdf		sim
+		Atos Oficiais 12.06	../fontes/2026/prefeitura/2026-06-12-atos-oficiais-12-06.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_12062026083248.pdf		sim
+		Atos Oficiais 19.06	../fontes/2026/prefeitura/2026-06-19-atos-oficiais-19-06.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_19062026082126.pdf		sim
+		Atos Oficiais 26.06	../fontes/2026/prefeitura/2026-06-26-atos-oficiais-26-06.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_26062026081438.pdf		sim
+		Atos Oficiais 03.07	../fontes/2026/prefeitura/2026-07-03-atos-oficiais-03-07.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_03072026082237.pdf		sim
+		Atos Oficiais 10.07	../fontes/2026/prefeitura/2026-07-10-atos-oficiais-10-07.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_13072026082200.pdf		sim
+		Atos Oficiais 17.07	../fontes/2026/prefeitura/2026-07-17-atos-oficiais-17-07.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_17072026084002.pdf		sim
+		Atos Oficiais 24.07	../fontes/2026/prefeitura/2026-07-24-atos-oficiais-24-07.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_24072026084832.pdf		sim
+		Atos Oficiais 31.07	../fontes/2026/prefeitura/2026-07-31-atos-oficiais-31-07.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_31072026081844.pdf		sim
+		Atos Oficiais 07.08	../fontes/2026/prefeitura/2026-08-07-atos-oficiais-07-08.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_10082026085018.pdf		sim
+		Atos Oficiais 14.08	../fontes/2026/prefeitura/2026-08-14-atos-oficiais-14-08.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_14082026083240.pdf		sim
+		Atos Oficiais 21.08	../fontes/2026/prefeitura/2026-08-21-atos-oficiais-21-08.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_21082026082101.pdf		sim
+		Atos Oficiais 28.08	../fontes/2026/prefeitura/2026-08-28-atos-oficiais-28-08.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_31082026082952.pdf		sim
+		Atos Oficiais 04.09	../fontes/2026/prefeitura/2026-09-04-atos-oficiais-04-09.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_04092026081621.pdf		sim
+		Atos Oficiais 11.09	../fontes/2026/prefeitura/2026-09-11-atos-oficiais-11-09.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_11092026111938.pdf		sim
+		Atos Oficiais 18.09	../fontes/2026/prefeitura/2026-09-18-atos-oficiais-18-09.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_18092026110022.pdf		sim
+		Atos Oficiais 25.09	../fontes/2026/prefeitura/2026-09-25-atos-oficiais-25-09.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_25092026080723.pdf		sim
+		Atos Oficiais 02.10	../fontes/2026/prefeitura/2026-10-02-atos-oficiais-02-10.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_02102026093054.pdf		sim
+		Atos Oficiais 09.10	../fontes/2026/prefeitura/2026-10-09-atos-oficiais-09-10.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_09102026090624.pdf		sim
+		Atos Oficiais 16.10	../fontes/2026/prefeitura/2026-10-16-atos-oficiais-16-10.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_16102026082629.pdf		sim
+		Atos Oficiais 23.10	../fontes/2026/prefeitura/2026-10-23-atos-oficiais-23-10.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_23102026080555.pdf		sim
+		Atos Oficiais 30.10	../fontes/2026/prefeitura/2026-10-30-atos-oficiais-30-10.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_03112026084817.pdf		sim
+		Atos Oficiais 06.11	../fontes/2026/prefeitura/2026-11-06-atos-oficiais-06-11.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_06112026082601.pdf		sim
+		Atos Oficiais 13.11	../fontes/2026/prefeitura/2026-11-13-atos-oficiais-13-11.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_13112026080825.pdf		sim
+		Atos Oficiais 19.11	../fontes/2026/prefeitura/2026-11-19-atos-oficiais-19-11.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_19112026141534.pdf		sim
+		Atos Oficiais 27.11	../fontes/2026/prefeitura/2026-11-27-atos-oficiais-27-11.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_27112026083651.pdf		sim
+		Atos Oficiais 04.12	../fontes/2026/prefeitura/2026-12-04-atos-oficiais-04-12.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_04122026081046.pdf		sim
+		Atos Oficiais 11.12	../fontes/2026/prefeitura/2026-12-11-atos-oficiais-11-12.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_11122026134849.pdf		sim
+		Atos Oficiais 18.12	../fontes/2026/prefeitura/2026-12-18-atos-oficiais-18-12.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_18122026080232.pdf		sim
+		Comunicado 48/2026	../fontes/2026/prefeitura/2026-12-18-comunicado-48-2026.xls	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_21122026072905.xls		sim
+		Comunicado nº 144/2026	../fontes/2026/prefeitura/2026-12-18-comunicado-144-2026.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_18122026092005.pdf		sim
+		Comunicado nº 145/2026	../fontes/2026/prefeitura/2026-12-18-comunicado-145-2026.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_18122026092016.pdf		sim
+		Comunicado nº 146/2026	../fontes/2026/prefeitura/2026-12-18-comunicado-146-2026.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_18122026092031.pdf		sim
+		Comunicado nº 147/2026	../fontes/2026/prefeitura/2026-12-18-comunicado-147-2026.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_18122026092043.pdf		sim
+		Comunicado nº 148/2026	../fontes/2026/prefeitura/2026-12-18-comunicado-148-2026.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_18122026092059.pdf		sim
+		Comunicado nº 149/2026	../fontes/2026/prefeitura/2026-12-18-comunicado-149-2026.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_18122026092114.pdf		sim
+		Comunicado nº 150/2026	../fontes/2026/prefeitura/2026-12-18-comunicado-150-2026.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_18122026092126.pdf		sim
+		Extrato de contrato – Pregoeira	../fontes/2026/prefeitura/2026-12-18-extrato-pregoeira.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_18122026092136.pdf		sim
+		Extrato de contrato – Subvenções	../fontes/2026/prefeitura/2026-12-18-extrato-subvencoes.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_18122026092154.pdf		sim
+		Extrato de contrato – Cooperação	../fontes/2026/prefeitura/2026-12-18-extrato-cooperacao.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_18122026092237.pdf		sim
+		Extrato de contrato – Aluguel	../fontes/2026/prefeitura/2026-12-18-extrato-aluguel.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_18122026092305.pdf		sim
+		Comunicado nº 151/2026	../fontes/2026/prefeitura/2026-12-25-comunicado-151-2026.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_23122026171205.pdf		sim
+		Comunicado nº 152/2026	../fontes/2026/prefeitura/2026-12-25-comunicado-152-2026.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_23122026171217.pdf		sim
+		Extrato de contrato – Pregoeira	../fontes/2026/prefeitura/2026-12-25-extrato-pregoeira.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_23122026171228.pdf		sim
+		Extrato de contrato – Subvenções	../fontes/2026/prefeitura/2026-12-25-extrato-subvencoes.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_23122026171239.pdf		sim
+		Extrato de contrato – Aluguel	../fontes/2026/prefeitura/2026-12-25-extrato-aluguel.pdf	https://ecrie.com.br/sistema/conteudos/arquivo/a_248_0_1_23122026171247.pdf		sim
