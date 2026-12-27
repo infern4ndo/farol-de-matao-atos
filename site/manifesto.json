@@ -15,15 +15,15 @@
   },
   {
    "id": "farol-sincronizacao",
-   "versao": "1.1.0",
-   "arquivo": "pacotes/farol-sincronizacao-1.1.0.zip",
-   "sha256": "5a2ab0381cf472fe399a518656e0fabe523d028c42b23c41400374589d642977"
+   "versao": "1.2.0",
+   "arquivo": "pacotes/farol-sincronizacao-1.2.0.zip",
+   "sha256": "5f2272638e9a5421bf912614ddf420cf5de57e228e8ca12519d6431899bc99a7"
   },
   {
    "id": "farol-de-matao",
-   "versao": "2.32.0",
-   "arquivo": "pacotes/farol-de-matao-2.32.0.zip",
-   "sha256": "383f7c60f52d4ee2ac2bd49c13916cd21837dc24a93c16d19ed5b527c058d1b3"
+   "versao": "2.33.0",
+   "arquivo": "pacotes/farol-de-matao-2.33.0.zip",
+   "sha256": "1e74836138888cacd88059295e69e30c97fac5758a7de5b96c2d4e96249cf648"
   }
  ],
  "itens": [
