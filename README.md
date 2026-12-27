@@ -28,10 +28,4 @@ fontes/
   captados. A lista de todos os atos lidos, um a um, está na página
   [Fontes oficiais](https://faroldematao.com.br/fontes-oficiais/) do site.
 
-## Pasta `site/`
-
-Guarda o que o próprio site lê e aplica: os textos já aprovados, com as suas
-imagens, e as versões do tema e dos plugins do Farol. É gerada por um script;
-não edite à mão. O `manifesto.json` traz o SHA-256 de cada arquivo.
-
 Toda mudança entra por pull request.
