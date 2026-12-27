@@ -128,6 +128,11 @@
    "sha256": "360be83f813314f7006df7d23a3b8a16d715c4cb02ce3d0e55edb58c9f26f6dc"
   },
   {
+   "id": "publicacoes/atualizacoes/2026-12-26-fontes-de-pesquisa",
+   "arquivo": "itens/publicacoes-atualizacoes-2026-12-26-fontes-de-pesquisa.json",
+   "sha256": "86ad206f37646a8bf9b560e563e2dde70e0f94818107ca809095d8fe807194c6"
+  },
+  {
    "id": "acervo",
    "arquivo": "itens/acervo.json",
    "sha256": "f95431225672a15fcfdfdab03acaa5a5fad2f0ab7de83cfea9b3252256d1cb82"
