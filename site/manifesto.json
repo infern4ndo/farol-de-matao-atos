@@ -123,6 +123,11 @@
    "sha256": "56f1b457f3130e51a6ec6e132cd1450898e0975ab5cde58d2d48be3f1525a7fb"
   },
   {
+   "id": "paginas/fontes-de-pesquisa/fontes-de-pesquisa",
+   "arquivo": "itens/paginas-fontes-de-pesquisa-fontes-de-pesquisa.json",
+   "sha256": "360be83f813314f7006df7d23a3b8a16d715c4cb02ce3d0e55edb58c9f26f6dc"
+  },
+  {
    "id": "acervo",
    "arquivo": "itens/acervo.json",
    "sha256": "f95431225672a15fcfdfdab03acaa5a5fad2f0ab7de83cfea9b3252256d1cb82"
