@@ -22,6 +22,8 @@ fontes/
 
 - A data no nome do arquivo é a semana da edição (sexta-feira), não a data
   de cada ato.
+- Nas pastas de 1960 e 1961 estão duas leis avulsas, citadas na matéria sobre o
+  brasão, com o texto do Legislação Digital. Ali, a data do nome é a da lei.
 - O `.pdf` é a cópia fiel do documento publicado; o `.txt` é o texto extraído,
   para busca. Os PDFs não são alterados.
 - `edicoes.csv` liga cada edição ao link original e à quantidade de atos
